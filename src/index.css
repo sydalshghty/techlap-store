@@ -75,3 +75,18 @@ ul{
   padding-right: 4px;
 }
 /*Start Category-navbar Style*/
+/*Start Promo Banners*/
+@media (max-width: 720px){
+  .promo-banners .container .all-banners{
+    display: none;
+  }
+}
+@media (min-width: 720px){
+  .promo-banners .container .all-banners-mobile{
+    display: none;
+  }
+}
+.all-banners .swiper-pagination-bullet.swiper-pagination-bullet-active{
+  background: var(--maincolor) !important;
+}
+/*End Promo Banners*/
