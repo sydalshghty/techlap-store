@@ -69,5 +69,12 @@
     "herobannermobile": "/hero-banner-en-mobile.jpg",
     "titlecategory": "main category",
     "brandstitle": "AUTHORIZED BRAND PARTNERS",
-    "brandslink": "View All Brands"
+    "brandslink": "View All Brands",
+    "newarrivals": {
+        "title": "New Arrivals",
+        "subtitle": "The newest high-performance laptops available for direct shipping",
+        "viewAll": "View All"
+    },
+    "whatsappBtn": "Order via WhatsApp",
+    "cartBtn": "Add to Cart"
 }

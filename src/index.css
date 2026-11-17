@@ -10,6 +10,10 @@
   --bgbtn: #F8FAFC;
   --bordercolor: #E2E8F0;
   --textcolor2: #334155;
+  --green-color: #059669;
+  --span-color: #94A3B8;
+  --bgtext: #F1F5F9;
+  --text-color-2: #64748B;
 }
 @theme {
   --font-cairo: "Cairo", sans-serif;
@@ -90,3 +94,17 @@ ul{
   background: var(--maincolor) !important;
 }
 /*End Promo Banners*/
+/*Start New-Arrivals*/
+@media (max-width: 520px){
+  .new-arrivals-products .heading h2{
+    font-size: 15px;
+  }
+  .new-arrivals-products .heading p{
+    font-size: 12px;
+  }
+  .new-arrivals-products .heading a{
+    font-size: 12px;
+    min-width: fit-content;
+  }
+}
+/*End New-Arrivals*/

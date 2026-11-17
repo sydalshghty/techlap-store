@@ -69,5 +69,12 @@
     "herobannermobile": "/hero-banner-ar-mobile.jpg",
     "titlecategory": "التصنيف الرئيسي",
     "brandstitle": "العلامات التجارية",
-    "brandslink": "عرض جميع العلامات التجارية"
+    "brandslink": "عرض جميع العلامات التجارية",
+    "newarrivals": {
+        "title": "وصل حديثاً",
+        "subtitle": "أحدث أجهزة اللابتوب عالية الأداء المتاحة للشحن المباشر",
+        "viewAll": "عرض الكل"
+    },
+    "whatsappBtn": "اطلب عبر واتساب",
+    "cartBtn": "أضف للسلة"
 }

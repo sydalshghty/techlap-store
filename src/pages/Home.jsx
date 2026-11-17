@@ -10,8 +10,7 @@ function Home() {
             <AllCategoriesSlider />
             <PromoBanners />
             <Brands />
-            {/*
-             <NewArrivalsProducts /> */}
+            <NewArrivalsProducts />
         </>
     )
 }
