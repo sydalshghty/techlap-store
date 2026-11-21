@@ -72,11 +72,10 @@ export default function NewArrivalsProducts() {
         <section className="pt-2 pb-2 new-arrivals-products">
             <div dir={language === 'en' ? 'ltr' : 'rtl'} className="container w-full">
                 {/* Header Section */}
-                <ProductHeadingSection title={t("newarrivals.title")} subtitle={t("newarrivals.subtitle")} viewAll={t("newarrivals.viewAll")} color='#10B981' />
+                <ProductHeadingSection title={t("newarrivals.title")} subtitle={t("newarrivals.subtitle")} viewAll={t("newarrivals.viewAll")} color='--green-light' />
                 {/* Product Grid */}
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
                     {products.map((product) => (
-
                         <div key={product.id} className="flex flex-col gap-1 overflow-hidden  border border-[--bordercolor] rounded-xl p-3">
 
                             {/* Image & Badge Area */}
@@ -89,7 +88,7 @@ export default function NewArrivalsProducts() {
 
                                 {/* Badge: uses start-2 to automatically switch sides based on RTL/LTR */}
                                 <span className={`absolute top-0 start-0 pl-2 pr-2 pt-0.5 pb-0.5 rounded text-[10px] font-bold text-white
-                                ${product.badge.type === 'new' ? 'bg-[--green-color]' : 'bg-[--maincolor]'}`
+                            ${product.badge.type === 'new' ? 'bg-[--green-color]' : 'bg-[--maincolor]'}`
                                 }>
                                     {product.badge[language]}
                                 </span>

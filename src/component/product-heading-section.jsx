@@ -3,7 +3,7 @@ function ProductHeadingSection(props) {
         <div className="flex justify-between gap-4 mb-6 sm:flex-row sm:items-end heading">
             <div>
                 <div className="flex items-center gap-2 mb-1">
-                    <span className={`w-2.5 h-2.5 rounded-full bg-[${props.color}]`}></span>
+                    <span className={`w-2.5 h-2.5 rounded-full`} style={{ backgroundColor: `var(${props.color})` }}></span>
                     <h2 className="text-xl font-bold text-[#0F172A]">{props.title}</h2>
                 </div>
                 <p className="text-[12px] text-[#64748B]">{props.subtitle}</p>

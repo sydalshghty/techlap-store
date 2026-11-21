@@ -76,5 +76,10 @@
         "viewAll": "View All"
     },
     "whatsappBtn": "Order via WhatsApp",
-    "cartBtn": "Add to Cart"
+    "cartBtn": "Add to Cart",
+    "mostPopular": {
+        "title": "Most Popular Picks",
+        "subtitle": "Top-rated peripherals and gaming setups chosen by pro content creators",
+        "viewAll": "View All"
+    }
 }

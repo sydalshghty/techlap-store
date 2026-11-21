@@ -14,6 +14,8 @@
   --span-color: #94A3B8;
   --bgtext: #F1F5F9;
   --text-color-2: #64748B;
+  --green-light: #10B981;
+  --yellow-color: #F59E0B;
 }
 @theme {
   --font-cairo: "Cairo", sans-serif;
@@ -108,3 +110,10 @@ ul{
   }
 }
 /*End New-Arrivals*/
+/*Start Two Banners Section*/
+@media (max-width: 520px){
+  .two-banners-section .container{
+    flex-direction: column;
+  }
+}
+/*End Two Banners Section*/
