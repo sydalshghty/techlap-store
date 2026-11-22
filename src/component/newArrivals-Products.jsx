@@ -14,7 +14,7 @@ const products = [
             en: 'Lenovo Legion Pro 5i (Core i7-14700HX / RTX 4070 / 32GB RAM / 1TB SSD)',
             ar: 'لينوفو ليجون برو 5i (كور i7-14700HX / RTX 4070 / 32 جيجابايت / 1 تيرابايت)'
         },
-        tags: [{ en: '16" 240Hz', ar: '16" 240Hz' }, { en: 'QHD+ 500nits', ar: 'QHD+ 500 شمعة' }],
+        tags: [{ en: '16 240Hz', ar: '16" 240Hz' }, { en: 'QHD+ 500nits', ar: 'QHD+ 500 شمعة' }],
         price: '6,799',
         oldPrice: '7,499',
         currency: { en: 'SAR', ar: 'ر.س' },

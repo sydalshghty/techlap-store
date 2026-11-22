@@ -39,28 +39,28 @@ function MostPopularProducts() {
         {
             id: 3,
             badge: { type: 'pro', en: 'PRO', ar: 'برو' },
-            brand: { en: 'HP • Omen Series', ar: 'اتش بي • سلسلة اومين' },
+            brand: { en: 'Razer • Mechanical Keyboards', ar: 'لوحات المفاتيح الميكانيكية' },
             title: {
-                en: 'HP Omen Transcend 14 OLED (Ultra 7 155H / RTX 4060 / 16GB / 1TB)',
-                ar: 'اتش بي اومين ترانسيند 14 اوليد (الترا 7 155H / RTX 4060 / 16 جيجابايت / 1 تيرابايت)'
+                en: `Razer Huntsman V3 Pro Analog Optical Esports Keyboard with Rapid Trigger`,
+                ar: `لوحة مفاتيح احترافية للألعاب بتقنية الاستجابة السريعة`
             },
-            tags: [{ en: 'OLED 2.8K', ar: 'OLED 2.8K' }, { en: 'Ultra Light 1.6kg', ar: 'وزن خفيف 1.6 كجم' }],
-            price: '6,199',
-            oldPrice: '6,899',
+            tags: [{ en: 'Gen-2 Analog', ar: 'Gen-2 Analog' }, { en: 'AR/EN Layout', ar: `AR/EN Layout` }],
+            price: '899',
+            oldPrice: '1,050',
             currency: { en: 'SAR', ar: 'ر.س' },
             image: ProductImg3
         },
         {
             id: 4,
             badge: { type: 'new', en: 'NEW', ar: 'جديد' },
-            brand: { en: 'MSI • Katana Series', ar: 'ام اس اي • سلسلة كاتانا' },
+            brand: { en: 'HyperX • Gaming Headsets', ar: `HyperX • سماعات الألعاب` },
             title: {
-                en: 'MSI Katana 15 B13V (i7-13620H / RTX 4050 6GB / 16GB RAM / 512GB)',
-                ar: 'ام اس اي كاتانا 15 B13V (i7-13620H / RTX 4050 / 16 جيجابايت / 512 جيجابايت)'
+                en: `HyperX Cloud III Wireless Gaming Headset (120-Hour Battery / DTS:X Spatial)`,
+                ar: `HyperX Cloud III Wireless Gaming Headset (بطارية 120 ساعة / صوت محيطي DTS:X)`
             },
-            tags: [{ en: 'IPS 144Hz', ar: 'IPS 144Hz' }, { en: 'Optimized Cooling', ar: 'تبريد محسن' }],
-            price: '3,999',
-            oldPrice: '4,450',
+            tags: [{ en: '120h Battery', ar: '120h Battery' }, { en: 'Noise Cancelling Mic', ar: `ميكروفون مزوّد بخاصية عزل الضوضاء` }],
+            price: '599',
+            oldPrice: '770',
             currency: { en: 'SAR', ar: 'ر.س' },
             image: ProductImg4
         }
@@ -68,7 +68,7 @@ function MostPopularProducts() {
     return (
         <section
             dir={language === 'en' ? 'ltr' : 'rtl'}
-            className="most-popular-products">
+            className="pt-2 pb-2 most-popular-products">
             <div className="container">
                 <ProductHeadingSection color='--yellow-color' title={t("mostPopular.title")} subtitle={t("mostPopular.subtitle")} viewAll={t("mostPopular.viewAll")} />
                 {/* Product Grid */}

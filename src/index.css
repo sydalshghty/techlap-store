@@ -16,6 +16,7 @@
   --text-color-2: #64748B;
   --green-light: #10B981;
   --yellow-color: #F59E0B;
+  --offers-color: #F43F5E
 }
 @theme {
   --font-cairo: "Cairo", sans-serif;

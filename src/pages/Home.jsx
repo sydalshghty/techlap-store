@@ -5,6 +5,8 @@ import Brands from "../component/brands";
 import NewArrivalsProducts from "../component/newArrivals-Products";
 import TwoBannersSection from "../component/two-banners-section";
 import MostPopularProducts from "../component/mostPopular-products";
+import BannerOffers from "../component/banner-offers";
+import OffersProducts from "../component/offers-products";
 function Home() {
     return (
         <>
@@ -15,6 +17,8 @@ function Home() {
             <NewArrivalsProducts />
             <TwoBannersSection />
             <MostPopularProducts />
+            <BannerOffers />
+            <OffersProducts />
         </>
     )
 }
