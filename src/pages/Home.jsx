@@ -7,6 +7,8 @@ import TwoBannersSection from "../component/two-banners-section";
 import MostPopularProducts from "../component/mostPopular-products";
 import BannerOffers from "../component/banner-offers";
 import OffersProducts from "../component/offers-products";
+import FeatureTechlap from "../component/feature-techlap";
+import Footer from "../component/footer";
 function Home() {
     return (
         <>
@@ -19,6 +21,8 @@ function Home() {
             <MostPopularProducts />
             <BannerOffers />
             <OffersProducts />
+            <FeatureTechlap />
+            <Footer />
         </>
     )
 }
