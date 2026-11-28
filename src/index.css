@@ -16,7 +16,8 @@
   --text-color-2: #64748B;
   --green-light: #10B981;
   --yellow-color: #F59E0B;
-  --offers-color: #F43F5E
+  --offers-color: #F43F5E;
+  --bg-icon: #F0F9FF;
 }
 @theme {
   --font-cairo: "Cairo", sans-serif;
@@ -30,6 +31,11 @@ body {
   font-family: "Cairo", sans-serif;
 }
 
+body .container{
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+}
 .scrollbar-hide {
   -ms-overflow-style: none;
   scrollbar-width: none;

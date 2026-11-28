@@ -1,8 +1,69 @@
-import React from "react";
-
+import logo_en from "../assets/techlap-logo-en.svg";
+import logo_ar from "../assets/techlap-logo-ar.svg";
 export default function Footer() {
+    const footerInformation = {
+        logo_en: logo_en,
+        logo_ar: logo_ar,
+        description_en: `The kingdom's leading premier destination for high-
+                            end laptops, custom gaming hardware, displays, and
+                            genuine peripherals with official agency warranty.`
+        ,
+        description_ar: `الوجهة الأولى في المملكة والخليج لأحدث أجهزة اللابتوب
+                            الاحترافية، عتاد الألعاب، شاشات العرض والملحقات الأصلية
+                            بضمان رسمي وأسعار تنافسية.`
+        ,
+        aboutcompany_title: {
+            title_en: 'About Company',
+            title_ar: 'عن الشركة'
+        },
+        aboutcompany_links: [
+            { id: 1, href: '#', name_en: "About TechLap", name_ar: "من نحن" },
+            { id: 2, href: '#', name_en: "Maintenance & Upgrade Services", name_ar: "خدمات الصيانة والترقية" },
+            { id: 3, href: '#', name_en: "Privacy Policy", name_ar: "سياسة الخصوصية" },
+            { id: 4, href: '#', name_en: "Terms of Service & Warranty", name_ar: "الشروط والأحكام" },
+            { id: 5, href: '#', name_en: "Return & Refund Policy", name_ar: "سياسة الاستبدال والاسترجاع" },
+            { id: 6, href: '#', name_en: "Frequently Asked Questions (FAQ)", name_ar: "الأسئلة الشائعة (FAQ)" },
+        ],
+        top_categories_title: {
+            title_en: "Top Categories",
+            title_ar: "التصنيفات"
+        },
+        topcategories_links: [
+            { id: 1, href: '#', name_en: "Gaming Laptops (RTX 40 Series)", name_ar: "لابتوبات الألعاب (Gaming)" },
+            { id: 2, href: '#', name_en: "Business & Student Ultrabooks", name_ar: "لابتوبات الأعمال والطلاب" },
+            { id: 3, href: '#', name_en: "Professional IPS & OLED Displays", name_ar: "شاشات العرض الاحترافية" },
+            { id: 4, href: '#', name_en: "Mice & Mechanical Keyboards", name_ar: "لوحات المفاتيح والماوسات" },
+            { id: 5, href: '#', name_en: "High Speed NVMe PCIe 4.0 SSDs", name_ar: "ذواكر التخزين SSD والرامات" },
+            { id: 6, href: '#', name_en: "GaN Fast Power Adapters", name_ar: "كوابل وشواحن سريعة" },
+        ],
+        Contact_Support_title: {
+            contact_en: "Contact Support",
+            contact_ar: "تواصل معنا"
+        },
+        Contact_Support_Time: {
+            contact_en: "Daily Support Hours: 9:00 AM - 10:00 PM",
+            contact_ar: "خدمة العملاء: السبت - الخميس (9:00 ص - 10:00 م)"
+        },
+        install_app_title: {
+            title_ar: "حمل تطبيق تيك لاب",
+            title_en: "Download Store App"
+        },
+        social_media_title: {
+            title_ar: "تابعنا على شبكات التواصل",
+            title_en: "Follow Us on Social Media"
+        },
+        paymant_title: {
+            title_ar: "نقبل الدفع عبر",
+            title_en: "Accepted Payment Methods"
+        },
+        rights_description: {
+            description_ar: "جميع الحقوق محفوظة © 2025 متجر تيك لاب للتقنية والتجارة (TechLap Trading Co.)",
+            description_en: "All Rights Reserved © 2025 TechLap Trading Co."
+        }
+    }
+
     return (
-        <footer dir="rtl" className="bg-[#050811] text-slate-300 font-sans pt-14 pb-8 border-t border-slate-900">
+        <footer className="bg-[#050811] text-slate-300 font-sans pt-14 pb-8 border-t border-slate-900">
             <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
 
                 {/* ================= TOP SECTION (4 COLUMNS) ================= */}
