@@ -1,12 +1,10 @@
 import TopHeader from "./Top-Header";
 import MainHeader from "./Main-Header";
-import CategoryNavbar from "./Category-Navbar";
 function Header() {
     return (
-        <div className="header sticky top-0 w-full h-full z-10">
+        <div className="fixed top-0 z-10 w-full h-full header">
             <TopHeader />
             <MainHeader />
-            <CategoryNavbar /> 
         </div>
     )
 }

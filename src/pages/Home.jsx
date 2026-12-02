@@ -9,9 +9,11 @@ import BannerOffers from "../component/banner-offers";
 import OffersProducts from "../component/offers-products";
 import FeatureTechlap from "../component/feature-techlap";
 import Footer from "../component/footer";
+import CategoryNavbar from "../component/Category-Navbar";
 function Home() {
     return (
-        <>
+        <div className="home-page mt-[112px]">
+            <CategoryNavbar />
             <HeroSlider />
             <AllCategoriesSlider />
             <PromoBanners />
@@ -23,7 +25,7 @@ function Home() {
             <OffersProducts />
             <FeatureTechlap />
             <Footer />
-        </>
+        </div>
     )
 }
 export default Home;

@@ -26,18 +26,14 @@ export default function MainHeader() {
                             </div>
                         </Link>
                         {/* Search */}
-                        <div className="flex-1 max-w-162.5">
+                        <div className="w-[45%]">
                             <div className="flex items-center h-10 gap-2 overflow-hidden border-2 rounded-lg border-sky-600">
-                                <button className="allcategories-btn cursor-pointer w-33.25 h-full bg-[#F8FAFC] border-l border-[#E2E8F0] flex justify-center gap-5 items-center pt-2.5 pb-2.5 pl-3 pr-3 m-auto">
-                                    <p className="text-[12px] font-medium text-[#334155]">{t("mainheader.categories")}</p>
-                                    <ChevronDown className="text-[#334155] " size={18} />
-                                </button>
                                 <input
                                     type="text"
                                     value={search}
                                     onChange={(e) => setSearch(e.target.value)}
                                     placeholder={t("mainheader.search")}
-                                    className="flex-1 min-w-0 h-full  text-[13px] text-[#94A3B8] font-extralight outline-none placeholder:text-gray-400"
+                                    className="flex-1 min-w-0 h-full  text-[13px] text-[#94A3B8] font-extralight outline-none placeholder:text-gray-400 pl-2 pr-2"
                                 />
                                 <button
                                     aria-label="Search"
@@ -108,11 +104,11 @@ export default function MainHeader() {
                     <div className="lg:hidden">
 
                         {/* Top Row */}
-                        <div className="flex items-center justify-between gap-3 pt-2 pb-2 h-13">
+                        <div className="flex items-center justify-between gap-3 pt-2 pb-2 h-13 sm:h-13">
 
                             {/* Logo */}
-                            <Link to={'/'} className="flex items-center gap-1 col-logo">
-                                <img src={techlapIcon} alt="logo" className="object-contain w-8 md:w-10" />
+                            <Link to={'/'} className="flex items-center justify-center gap-1 col-logo">
+                                <img src={techlapIcon} alt="logo" className="object-contain w-10 h-10 md:w-10" />
                                 <div className="col-text-logo">
                                     <h1 className="text-[18px] lg:text-[24px]  font-extrabold">
                                         <span className="text-[#0F172A]">{t("mainheader.logotext1")}</span>
@@ -123,7 +119,7 @@ export default function MainHeader() {
                             </Link>
 
                             {/* Search */}
-                            <div className="w-[50%]">
+                            <div className="w-[50%] hidden sm:block">
                                 <div className="flex items-center gap-2 overflow-hidden border-2 rounded-lg h-9 border-sky-600">
                                     <input
                                         type="text"
@@ -143,14 +139,19 @@ export default function MainHeader() {
 
                             {/* Mobile Actions */}
                             <div className="flex items-center gap-4">
-                                <button aria-label="Wishlist" className="relative hidden cursor-pointer sm:flex">
+                                <button
+                                    aria-label="Search" className="block cursor-pointer sm:hidden btn-search-mobile"
+                                >
+                                    <Search size={18} />
+                                </button>
+                                <button aria-label="Wishlist" className="relative cursor-pointer ">
+
                                     <Heart size={20} />
 
                                     <span className="absolute -top-2 -right-2 bg-rose-500 text-white font-sans text-[10px] w-4 h-4 rounded-full flex items-center justify-center">
                                         3
                                     </span>
                                 </button>
-
                                 <button aria-label="Cart" className="relative cursor-pointer">
                                     <ShoppingCart size={20} />
 
