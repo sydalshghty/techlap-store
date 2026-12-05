@@ -8,28 +8,12 @@ import DailyDealsIcon from "../assets/daily-deals-icon.svg";
 import { useTranslation } from 'react-i18next';
 import MenuCategories from "./menu-categories";
 
-const categories = [
-    "Gaming Laptops",
-    "Business Laptops",
-    "144Hz+ Gaming Monitors",
-    "Keyboards & Mice",
-    "Backpacks & Cases",
-    "SSDs & RAM Memory",
-    "GaN Fast Chargers",
-    "Graphic Cards",
-    "Motherboards"
-];
+
 const CategoryNavbar = ({ onClose }) => {
-    const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
     const [showMenu, setShowMenu] = useState(false);
     const { t, i18n } = useTranslation();
-
-    const currentLanguage = i18n.language;
-    const isArabic = currentLanguage.startsWith('ar');
-
+    const language = i18n.resolvedLanguage;
     const categoriesList = t('categories', { returnObjects: true }) || [];
-
-
     return (
         <>
             <nav className="category-navbar  w-full bg-white border-b border-(--bordercolor)">
@@ -49,8 +33,8 @@ const CategoryNavbar = ({ onClose }) => {
                             <div className="absolute top-0 bottom-0 right-0 z-10 w-8 pointer-events-none bg-linear-to-l from-white to-transparent"></div>
 
                             <Swiper
-                                key={currentLanguage}
-                                dir={isArabic ? "rtl" : "ltr"}
+                                key={language}
+                                dir={language === 'en' ? 'ltr' : 'rtl'}
                                 slidesPerView="auto"
                                 spaceBetween={24}
                                 freeMode={true}
@@ -75,7 +59,7 @@ const CategoryNavbar = ({ onClose }) => {
                                             href="#"
                                             className="text-[12px] font-medium text-[var(--textcolor2)] hover:text-[var(--maincolor)] whitespace-nowrap transition-colors py-2 block cursor-pointer"
                                         >
-                                            {category.name}
+                                            {language === 'en' ? category.name_en : category.name_ar}
                                         </a>
                                     </SwiperSlide>
                                 ))}

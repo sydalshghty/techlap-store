@@ -20,47 +20,56 @@
     "categories": [
         {
             "id": 1,
-            "name": "Business Laptops",
+            "name_en": "Headphones",
+            "img": "/src/assets/Head-Phones-img.png",
             "href": "#"
         },
         {
             "id": 2,
-            "name": "Business Laptops",
+            "name_en": "Mobiles",
+            "img": "/src/assets/Mobiles-img.png",
             "href": "#"
         },
         {
             "id": 3,
-            "name": "Business Laptops",
+            "name_en": "PC",
+            "img": "/src/assets/PC-img.png",
             "href": "#"
         },
         {
             "id": 4,
-            "name": "Business Laptops",
+            "name_en": "Televisions",
+            "img": "/src/assets/Televisions.png",
             "href": "#"
         },
         {
             "id": 5,
-            "name": "Business Laptops",
+            "name_en": "Wearables",
+            "img": "/src/assets/Wearables.png",
             "href": "#"
         },
         {
             "id": 6,
-            "name": "Business Laptops",
+            "name_en": "Laptops",
+            "img": "/src/assets/Laptops.png",
             "href": "#"
         },
         {
             "id": 7,
-            "name": "Business Laptops",
+            "name_en": "Mobile Accessories",
+            "img": "/src/assets/Mobiles-accessories.png",
             "href": "#"
         },
         {
             "id": 8,
-            "name": "Business Laptops",
+            "name_en": "Tablet",
+            "img": "/src/assets/tablets.png",
             "href": "#"
         },
         {
             "id": 9,
-            "name": "Business Laptops",
+            "name_en": "Speakers",
+            "img": "/src/assets/Speakers.png",
             "href": "#"
         }
     ],

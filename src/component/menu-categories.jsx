@@ -1,8 +1,9 @@
 import { X, ChevronRight, ChevronLeft } from "lucide-react";
 import { useTranslation } from "react-i18next";
 function MenuCategories({ onClose }) {
-    const { t } = useTranslation();
-    const language = localStorage.getItem("language");
+    const { t,i18n } = useTranslation();
+    const language = i18n.resolvedLanguage
+    const categoriesList = t('categories', { returnObjects: true }) || [];
 
     return (
         <section className="fixed top-0 left-0 z-50 w-full h-full menu-categories bg-black/20">
@@ -13,42 +14,19 @@ function MenuCategories({ onClose }) {
                 </div>
                 <div className="all-categories">
                     <ul className="flex flex-col">
-                        <li className="flex items-center justify-between h-12 cursor-pointer" onClick={onClose}>
-                            <p className="pl-3 pr-3 text-[14px] font-normal text-[#0C0D0D] capitalize">{t("titlecategory")}</p>
-                            {
-                                language == "en" ?
-                                    <ChevronRight className="pr-3 text-[#57595B]" size={32} />
-                                    :
-                                    <ChevronLeft className="pl-3 text-[#57595B]" size={32} />
-                            }
-                        </li>
-                        <li className="flex items-center justify-between h-12 cursor-pointer" onClick={onClose}>
-                            <p className="pl-3 pr-3 text-[14px] font-normal text-[#0C0D0D] capitalize">{t("titlecategory")}</p>
-                            {
-                                language == "en" ?
-                                    <ChevronRight className="pr-3 text-[#57595B]" size={32} />
-                                    :
-                                    <ChevronLeft className="pl-3 text-[#57595B]" size={32} />
-                            }
-                        </li>
-                        <li className="flex items-center justify-between h-12 cursor-pointer" onClick={onClose}>
-                            <p className="pl-3 pr-3 text-[14px] font-normal text-[#0C0D0D] capitalize">{t("titlecategory")}</p>
-                            {
-                                language == "en" ?
-                                    <ChevronRight className="pr-3 text-[#57595B]" size={32} />
-                                    :
-                                    <ChevronLeft className="pl-3 text-[#57595B]" size={32} />
-                            }
-                        </li>
-                        <li className="flex items-center justify-between h-12 cursor-pointer" onClick={onClose}>
-                            <p className="pl-3 pr-3 text-[14px] font-normal text-[#0C0D0D] capitalize">{t("titlecategory")}</p>
-                            {
-                                language == "en" ?
-                                    <ChevronRight className="pr-3 text-[#57595B]" size={32} />
-                                    :
-                                    <ChevronLeft className="pl-3 text-[#57595B]" size={32} />
-                            }
-                        </li>
+                        {categoriesList.map((category,index) => {
+                            return(
+                                <a key={category.id} href={category.href} className="flex items-center justify-between h-12 cursor-pointer" onClick={onClose}>
+                                    <p className="pl-3 pr-3 text-[14px] font-normal text-[#0C0D0D] capitalize">{language === 'en' ? category.name_en : category.name_ar}</p>
+                                    {
+                                        language === "en" ?
+                                            <ChevronRight className="pr-3 text-[#57595B]" size={32} />
+                                            :
+                                            <ChevronLeft className="pl-3 text-[#57595B]" size={32} />
+                                    }
+                                </a>
+                           )
+                        })}
                     </ul>
                 </div>
             </div>

@@ -2,7 +2,7 @@ import TopHeader from "./Top-Header";
 import MainHeader from "./Main-Header";
 function Header() {
     return (
-        <div className="fixed top-0 z-10 w-full h-full header">
+        <div className="sticky top-0 z-10 w-full h-full header">
             <TopHeader />
             <MainHeader />
         </div>

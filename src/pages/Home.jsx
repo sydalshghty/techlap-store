@@ -12,11 +12,11 @@ import Footer from "../component/footer";
 import CategoryNavbar from "../component/Category-Navbar";
 function Home() {
     return (
-        <div className="home-page mt-[112px]">
+        <div className="home-page">
             <CategoryNavbar />
             <HeroSlider />
             <AllCategoriesSlider />
-            <PromoBanners />
+           {/* <PromoBanners />
             <Brands />
             <NewArrivalsProducts />
             <TwoBannersSection />
@@ -24,7 +24,7 @@ function Home() {
             <BannerOffers />
             <OffersProducts />
             <FeatureTechlap />
-            <Footer />
+            <Footer /> */}
         </div>
     )
 }
