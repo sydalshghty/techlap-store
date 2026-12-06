@@ -124,3 +124,24 @@ ul{
   }
 }
 /*End Two Banners Section*/
+/*Start Style Menu categories*/
+.category-li{
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+.category-li:hover{
+  background-color: var(--maincolor);
+}
+.category-li:hover svg,
+.category-li:hover p{
+  color: white;
+}
+/*End Style Menu categories*/
+.swiper-pagination-bullet{
+  color: var(--maincolor);
+}
+
+@media (max-width: 768px){
+  .swiper-pagination{
+    display: none;
+  }
+}

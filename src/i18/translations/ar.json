@@ -17,6 +17,7 @@
         "login": "تسجيل الدخول"
     },
     "btncategories": "جميع التصنيفات",
+    "view-all-btn": "عرض الكل",
     "categories": [
         {
             "id": 1,
@@ -73,6 +74,7 @@
             "href": "#"
         }
     ],
+    "title-category": "تسوق حسب الفئة",
     "dailydeals": "عروض يومية",
     "herobanner": "/hero-banner-ar.jpg",
     "herobannermobile": "/hero-banner-ar-mobile.jpg",

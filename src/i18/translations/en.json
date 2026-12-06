@@ -17,6 +17,8 @@
         "login": "Login"
     },
     "btncategories": "All Categories",
+    "title-category": "shop by category",
+    "view-all-btn": "view all",
     "categories": [
         {
             "id": 1,

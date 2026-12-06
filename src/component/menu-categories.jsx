@@ -13,10 +13,10 @@ function MenuCategories({ onClose }) {
                     <X className="pr-3 pl-3 text-[#57595B] cursor-pointer" size={44} onClick={onClose} />
                 </div>
                 <div className="all-categories">
-                    <ul className="flex flex-col">
+                    <ul className="flex flex-col gap-2">
                         {categoriesList.map((category,index) => {
                             return(
-                                <a key={category.id} href={category.href} className="flex items-center justify-between h-12 cursor-pointer" onClick={onClose}>
+                                <a key={category.id} href={category.href} className="category-li  flex items-center justify-between h-12 cursor-pointer" onClick={onClose}>
                                     <p className="pl-3 pr-3 text-[14px] font-normal text-[#0C0D0D] capitalize">{language === 'en' ? category.name_en : category.name_ar}</p>
                                     {
                                         language === "en" ?

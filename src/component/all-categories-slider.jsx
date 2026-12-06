@@ -12,20 +12,16 @@ export default function AllCategoriesSlider() {
     const language = i18n.resolvedLanguage;
     const categoriesList = t('categories', { returnObjects: true }) || [];
 
-  /*  useEffect(() => {
-        if (swiperRef.current && swiperRef.current.swiper) {
-            const swiper = swiperRef.current.swiper;
-            swiper.changeLanguageDirection(language === 'en' ? 'ltr' : 'rtl');
-            swiper.update();
-        }
-    }, [ language ]);*/
-
     return (
         <section className='pt-2 pb-2 allcategories-slider'>
             <div
                 dir={language === 'en' ? 'ltr' : 'rtl'}
                 className="container relative w-full overflow-hidden bg-white"
             >
+                <div className='col-heading flex w-full justify-between items-center mb-2'>
+                    <h1 className='text-[15px] lg:text-[20px] capitalize font-medium'>{t("title-category")}</h1>
+                    <a href="#" className='text-[12px] lg:text-[15px] text-[--maincolor] capitalize'>{t("view-all-btn")}</a>
+                </div>
                 <Swiper
                     dir={language === 'en' ? "ltr" : "rtl"}
                     key={language}
@@ -39,9 +35,9 @@ export default function AllCategoriesSlider() {
                     spaceBetween={16}
                     slidesPerView={3}
                     breakpoints={{
-                        480: { slidesPerView: 3, spaceBetween: 16 },
-                        640: { slidesPerView: 4, spaceBetween: 20 },
-                        768: { slidesPerView: 5, spaceBetween: 20 },
+                        480: { slidesPerView: 4, spaceBetween: 16 },
+                        640: { slidesPerView: 5, spaceBetween: 20 },
+                        768: { slidesPerView: 6, spaceBetween: 20 },
                         1024: { slidesPerView: 7, spaceBetween: 24 },
                         1280: { slidesPerView: 8, spaceBetween: 24 },
                     }}
@@ -50,7 +46,7 @@ export default function AllCategoriesSlider() {
                     {categoriesList.map((category,index) => (
                         <SwiperSlide key={category.id}>
                             <a href={category.href} className="flex flex-col items-center justify-center text-center select-none group">
-                                <div className="flex items-center justify-center w-16 h-16 p-0.5 bg-white border rounded-full border-slate-200">
+                                <div className="flex items-center justify-center w-14 h-14 lg:w-20 lg:h-20 p-0.5 bg-white border rounded-full border-slate-200">
                                     <img
                                         src={category.img}
                                         alt={language === 'en' ? category.name_en : category.name_ar}
