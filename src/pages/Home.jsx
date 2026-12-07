@@ -16,10 +16,10 @@ function Home() {
             <CategoryNavbar />
             <HeroSlider />
             <AllCategoriesSlider />
-            <OffersProducts />
-            {/* <OffersProducts />
+            {/*<OffersProducts />
+             <OffersProducts />
             <PromoBanners />
-            <Brands /> 
+            <Brands />
             <NewArrivalsProducts />
             <TwoBannersSection />
             <MostPopularProducts />

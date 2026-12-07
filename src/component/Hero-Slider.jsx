@@ -3,26 +3,48 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/pagination";
-import Tablet_en from "../assets/tablet-banner-en.png";
-import Tablet_ar from "../assets/tablet-banner-ar.png";
-import PCBanner_en from "../assets/PC-banner-en.png";
-import PCBanner_ar from "../assets/PC-banner-ar.png";
-import Mobile_en from "../assets/mobiles-banner-en.png";
-import Mobile_ar from "../assets/mobiles-banner-ar.png";
-import HeadPhones_en from "../assets/headphones-banner-en.png";
-import HeadPhones_ar from "../assets/headphones-banner-ar.png";
-import SmartPhones_en from "../assets/smart-phones-banner-en.png";
-import SmartPhones_ar from "../assets/smart-phones-banner-ar.png";
-import Speaker_en from "../assets/speaker-banner-en.png";
-import Speaker_ar from "../assets/speaker-banner-ar.png";
+import TabletLaptops_en from "../assets/tablet-banner-en.png";
+import TabletLaptops_ar from "../assets/tablet-banner-ar.png";
 
+import PCBannerLaptops_en from "../assets/PC-banner-en.png";
+import PCBannerLaptops_ar from "../assets/PC-banner-ar.png";
+
+import MobileLaptops_en from "../assets/mobiles-banner-en.png";
+import MobileLaptops_ar from "../assets/mobiles-banner-ar.png";
+
+import HeadPhonesLaptops_en from "../assets/headphones-banner-en.png";
+import HeadPhonesLaptops_ar from "../assets/headphones-banner-ar.png";
+
+import SmartPhonesLaptops_en from "../assets/smart-phones-banner-en.png";
+import SmartPhonesLaptops_ar from "../assets/smart-phones-banner-ar.png";
+
+import SpeakerLaptops_en from "../assets/speaker-banner-en.png";
+import SpeakerLaptops_ar from "../assets/speaker-banner-ar.png";
+
+import HeadPhonesMobile_en from "../assets/headphones-banner-mobile-en.jpg";
+import HeadPhonesMobile_ar from "../assets/headphones-banner-mobile-ar.jpg";
+
+import MobilesMobile_en from "../assets/mobiles-banner-mobile-en.jpg";
+import MobilesMobile_ar from "../assets/mobiles-banner-mobile-ar.jpg";
+
+import TabletMobile_en from "../assets/tablet-banner-mobile-en.jpg";
+import TabletMobile_ar from "../assets/tablet-banner-mobile-ar.jpg";
+
+import PCMobile_en from "../assets/PC-banner-mobile-en.jpg";
+import PCMobile_ar from "../assets/PC-banner-mobile-ar.jpg";
+
+import SmartPhonesMobile_en from "../assets/smart-phones-mobile-banner-en.jpg";
+import SmartPhonesMobile_ar from "../assets/smart-phones-banner-mobile-ar.jpg";
+
+import SpeakerMobile_en from "../assets/speaker-banner-mobile-en.jpg";
+import SpeakerMobile_ar from "../assets/speaker-banner-mobile-ar.jpg";
 const banners = [
-    { id: 1, img_en: HeadPhones_en, img_ar: HeadPhones_ar, href: "#" },
-    { id: 2, img_en: Mobile_en, img_ar: Mobile_ar, href: "#" },
-    { id: 3, img_en: Tablet_en, img_ar: Tablet_ar, href: "#" },
-    { id: 4, img_en: PCBanner_en, img_ar: PCBanner_ar, href: "#" },
-    { id: 5, img_en: SmartPhones_en, img_ar: SmartPhones_ar, href: "#" },
-    { id: 6, img_en: Speaker_en, img_ar: Speaker_ar, href: "#" },
+    { id: 1, imgLaptop_en: HeadPhonesLaptops_en, imgLaptop_ar: HeadPhonesLaptops_ar, imgMobile_en: HeadPhonesMobile_en, imgMobile_ar: HeadPhonesMobile_ar, href: "#" },
+    { id: 2, imgLaptop_en: MobileLaptops_en, imgLaptop_ar: MobileLaptops_ar, imgMobile_en: MobilesMobile_en, imgMobile_ar: MobilesMobile_ar, href: "#" },
+    { id: 3, imgLaptop_en: TabletLaptops_en, imgLaptop_ar: TabletLaptops_ar, imgMobile_en: TabletMobile_en, imgMobile_ar: TabletMobile_ar, href: "#" },
+    { id: 4, imgLaptop_en: PCBannerLaptops_en, imgLaptop_ar: PCBannerLaptops_ar, imgMobile_en: PCMobile_en, imgMobile_ar: PCMobile_ar, href: "#" },
+    { id: 5, imgLaptop_en: SmartPhonesLaptops_en, imgLaptop_ar: SmartPhonesLaptops_ar, imgMobile_en: SmartPhonesMobile_en, imgMobile_ar: SmartPhonesMobile_ar, href: "#" },
+    { id: 6, imgLaptop_en: SpeakerLaptops_en, imgLaptop_ar: SpeakerLaptops_ar, imgMobile_en: SpeakerMobile_en, imgMobile_ar: SpeakerMobile_ar, href: "#" },
 ]
 
 function HeroSlider() {
@@ -50,7 +72,8 @@ function HeroSlider() {
                         return (
                             <SwiperSlide key={banner.id}>
                                 <a href={banner.href}>
-                                    <img src={language === 'en' ? banner.img_en : banner.img_ar} alt="hero-banner" fetchPriority="high" loading="eager" className="object-contain w-full h-full" />
+                                    <img src={language === 'en' ? banner.imgLaptop_en : banner.imgLaptop_ar} alt="hero-banner" fetchPriority="high" loading="eager" className="object-contain w-full h-full banner-laptop" />
+                                    <img src={language === 'en' ? banner.imgMobile_en : banner.imgMobile_ar} alt="hero-banner" fetchPriority="high" loading="eager" className="hidden object-contain w-full h-full banner-mobile" />
                                 </a>
                             </SwiperSlide>
                         )

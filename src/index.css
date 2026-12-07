@@ -145,3 +145,12 @@ ul{
     display: none;
   }
 }
+/*Show Banner Laptop and Mobile*/
+@media (max-width: 650px){
+  .hero-slider .container .banner-laptop{
+    display: none;
+  }
+  .hero-slider .container .banner-mobile{
+    display: block;
+  }
+}
