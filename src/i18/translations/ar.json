@@ -22,55 +22,55 @@
         {
             "id": 1,
             "name_ar": "سماعات",
-            "img": "/src/assets/Head-Phones-img.png",
+            "img": "/Head-Phones-img.png",
             "href": "#"
         },
         {
             "id": 2,
             "name_ar": "موبيلات",
-            "img": "/src/assets/Mobiles-img.png",
+            "img": "/Mobiles-img.png",
             "href": "#"
         },
         {
             "id": 3,
             "name_ar": "عالم الكمبيوتر",
-            "img": "/src/assets/PC-img.png",
+            "img": "/PC-img.png",
             "href": "#"
         },
         {
             "id": 4,
             "name_ar": "تلفزيونات",
-            "img": "/src/assets/Televisions.png",
+            "img": "/Televisions.png",
             "href": "#"
         },
         {
             "id": 5,
             "name_ar": "ساعات ذكية",
-            "img": "/src/assets/Wearables.png",
+            "img": "/Wearables.png",
             "href": "#"
         },
         {
             "id": 6,
             "name_ar": "لابتوب",
-            "img": "/src/assets/Laptops.png",
+            "img": "/Laptops.png",
             "href": "#"
         },
         {
             "id": 7,
             "name_ar": "اكسسورات الموبيلات",
-            "img": "/src/assets/Mobiles-accessories.png",
+            "img": "/Mobiles-accessories.png",
             "href": "#"
         },
         {
             "id": 8,
             "name_ar": "تابلت",
-            "img": "/src/assets/tablets.png",
+            "img": "/tablets.png",
             "href": "#"
         },
         {
             "id": 9,
             "name_ar": "سبيكر",
-            "img": "/src/assets/Speakers.png",
+            "img": "/Speakers.png",
             "href": "#"
         }
     ],

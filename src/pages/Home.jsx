@@ -16,7 +16,8 @@ function Home() {
             <CategoryNavbar />
             <HeroSlider />
             <AllCategoriesSlider />
-           {/* <OffersProducts />
+            <OffersProducts />
+            {/* <OffersProducts />
             <PromoBanners />
             <Brands /> 
             <NewArrivalsProducts />
