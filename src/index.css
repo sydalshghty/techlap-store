@@ -146,11 +146,31 @@ ul{
   }
 }
 /*Show Banner Laptop and Mobile*/
-@media (max-width: 650px){
+@media (max-width: 520px){
   .hero-slider .container .banner-laptop{
     display: none;
   }
   .hero-slider .container .banner-mobile{
     display: block;
   }
+}
+
+/*next-prev-btn style*/
+.next-prev-btn .prev-btn:hover,
+.next-prev-btn .next-btn:hover{
+  background-color: var(--maincolor);
+  border-color: transparent;
+}
+.next-prev-btn .prev-btn:hover svg,
+.next-prev-btn .next-btn:hover svg{
+  color: white;
+}
+
+/*add-to-cart-btn*/
+.add-to-cart-btn{
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+.add-to-cart-btn:hover{
+  background-color: var(--maincolor);
+  color: white;
 }

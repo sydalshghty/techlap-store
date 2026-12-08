@@ -5,10 +5,10 @@ import { useTranslation } from 'react-i18next';
 import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/autoplay';
-
+import ProductHeadingSection from './product-heading-section';
 export default function AllCategoriesSlider() {
     const swiperRef = useRef(null);
-    const { t,i18n } = useTranslation();
+    const { t, i18n } = useTranslation();
     const language = i18n.resolvedLanguage;
     const categoriesList = t('categories', { returnObjects: true }) || [];
 
@@ -18,10 +18,7 @@ export default function AllCategoriesSlider() {
                 dir={language === 'en' ? 'ltr' : 'rtl'}
                 className="container relative w-full overflow-hidden bg-white"
             >
-                <div className='col-heading flex w-full justify-between items-center mb-2'>
-                    <h1 className='text-[15px] lg:text-[20px] capitalize font-medium'>{t("title-category")}</h1>
-                    <a href="#" className='text-[12px] lg:text-[15px] text-[--maincolor] capitalize'>{t("view-all-btn")}</a>
-                </div>
+                <ProductHeadingSection title={t("title-category")} viewAll={t("view-all-btn")} />
                 <Swiper
                     dir={language === 'en' ? "ltr" : "rtl"}
                     key={language}
@@ -43,7 +40,7 @@ export default function AllCategoriesSlider() {
                     }}
                     className="w-full"
                 >
-                    {categoriesList.map((category,index) => (
+                    {categoriesList.map((category, index) => (
                         <SwiperSlide key={category.id}>
                             <a href={category.href} className="flex flex-col items-center justify-center text-center select-none group">
                                 <div className="flex items-center justify-center w-14 h-14 lg:w-20 lg:h-20 p-0.5 bg-white border rounded-full border-slate-200">
@@ -58,7 +55,7 @@ export default function AllCategoriesSlider() {
                                 </span>
                                 <span className="mt-3 text-xs font-medium  text-[#334155]">
 
-                                </span> 
+                                </span>
                             </a>
                         </SwiperSlide>
                     ))}
