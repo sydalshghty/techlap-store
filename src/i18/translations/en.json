@@ -1,8 +1,8 @@
 {
     "topheader": {
         "support": "Technical Support: 8000-244-8888",
-        "shipping": "Free shipping on orders over 300 SAR",
-        "currency": "Saudi Arabia (SAR) 🇸🇦"
+        "shipping": "Free shipping on orders over 500 EGP",
+        "currency": "Egypt (EGP)"
     },
     "mainheader": {
         "logotext1": "TECH",
@@ -12,7 +12,7 @@
         "welcome": "Welcome",
         "search": "Search products, graphics cards, accessories...",
         "categories": "All Categories",
-        "currency": "SAR",
+        "currency": "EGP",
         "store": "Techlap Store",
         "login": "Login"
     },
@@ -100,5 +100,6 @@
     },
     "headPhones": "Head Phones",
     "addedToWishlist": "Product added to your wishlist ❤️",
-    "removedFromWishlist": "Product removed from your wishlist"
+    "removedFromWishlist": "Product removed from your wishlist",
+    "addToCartMessage": "Product added to your cart successfully!"
 }

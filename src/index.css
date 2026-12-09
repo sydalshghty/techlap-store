@@ -165,6 +165,11 @@ ul{
 .next-prev-btn .next-btn:hover svg{
   color: white;
 }
+@media (max-width: 650px){
+  .next-prev-btn{
+    display: none;
+  }
+}
 
 /*add-to-cart-btn*/
 .add-to-cart-btn{

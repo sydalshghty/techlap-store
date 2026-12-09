@@ -1,11 +1,12 @@
 import { useRef, useEffect } from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { Navigation, Autoplay } from 'swiper/modules';
+import { Navigation } from 'swiper/modules';
 import { useTranslation } from 'react-i18next';
 import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/autoplay';
 import ProductHeadingSection from './product-heading-section';
+import { ChevronLeft, ChevronRight } from "lucide-react";
 export default function AllCategoriesSlider() {
     const swiperRef = useRef(null);
     const { t, i18n } = useTranslation();
@@ -13,22 +14,34 @@ export default function AllCategoriesSlider() {
     const categoriesList = t('categories', { returnObjects: true }) || [];
 
     return (
-        <section className='pt-2 pb-2 allcategories-slider'>
+        <section className='pt-2 allcategories-slider'>
             <div
                 dir={language === 'en' ? 'ltr' : 'rtl'}
                 className="container relative w-full overflow-hidden bg-white"
             >
-                <ProductHeadingSection title={t("title-category")} viewAll={t("view-all-btn")} />
+                <div className="flex items-center justify-between w-full mb-2">
+                    <div className="w-[98%]">
+                        <ProductHeadingSection
+                            title={t("title-category")} />
+                    </div>
+                    <div className={`next-prev-btn  flex gap-2 ${language === 'ar' ? 'flex-row-reverse' : ""}`}>
+                        <div
+                            onClick={() => swiperRef.current?.slidePrev()}
+                            className="prev-btn w-[32px] h-[32px] border rounded-full flex justify-center items-center cursor-pointer">
+                            <ChevronLeft size={18} className="text-[--maincolor]" />
+                        </div>
+                        <div
+                            onClick={() => swiperRef.current?.slideNext()}
+                            className="next-btn w-[32px] h-[32px] border rounded-full flex justify-center items-center cursor-pointer">
+                            <ChevronRight size={18} className="text-[--maincolor]" />
+                        </div>
+                    </div>
+                </div>
                 <Swiper
                     dir={language === 'en' ? "ltr" : "rtl"}
                     key={language}
                     ref={swiperRef}
-                    modules={[Navigation, Autoplay]}
-                    autoplay={{
-                        delay: 3000,
-                        disableOnInteraction: false,
-                        pauseOnMouseEnter: true,
-                    }}
+                    modules={[Navigation]}
                     spaceBetween={16}
                     slidesPerView={3}
                     breakpoints={{
@@ -38,6 +51,7 @@ export default function AllCategoriesSlider() {
                         1024: { slidesPerView: 7, spaceBetween: 24 },
                         1280: { slidesPerView: 8, spaceBetween: 24 },
                     }}
+                    onSwiper={(swiper) => (swiperRef.current = swiper)}
                     className="w-full"
                 >
                     {categoriesList.map((category, index) => (

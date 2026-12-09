@@ -145,6 +145,11 @@ function HeadPhonesProducts() {
         localStorage.setItem('wishlistProducts', JSON.stringify(wishlist));
     }, [wishlist]);
 
+    /*message add product to cart*/
+    const addTocartMessage = () => {
+        toast(t("addToCartMessage"));
+    }
+
     /*order product by whatsapp number*/
     const createWhatsAppLink = (product) => {
         const phoneNumber = "201271382350";
@@ -160,9 +165,9 @@ function HeadPhonesProducts() {
     return (
         <section
             dir={language === 'en' ? 'ltr' : 'rtl'}
-            className="w-full h-full pt-2 pb-2 offers-products">
+            className="w-full h-full pt-2 offers-products">
             <div className="container w-full h-full">
-                <div className="w-full flex justify-between items-center mb-2">
+                <div className="flex items-center justify-between w-full mb-2">
                     <div className="w-[98%]">
                         <ProductHeadingSection
                             title={t("headPhones")} />
@@ -191,19 +196,19 @@ function HeadPhonesProducts() {
                         }}
                         loop
                         spaceBetween={16}
-                        slidesPerView={1}
+                        slidesPerView={1.3}
                         breakpoints={{
-                            640: { slidesPerView: 2.5 },
+                            620: { slidesPerView: 2.5 },
                             1024: { slidesPerView: 4 },
                         }}
                         onSwiper={(swiper) => (swiperRef.current = swiper)}
                         className="w-full"
                     >
                         {products.map((product) => (
-                            <SwiperSlide key={product.id} className="max-w-[300px] flex flex-col gap-1 overflow-hidden  border border-[--bordercolor] rounded-xl p-3">
+                            <SwiperSlide key={product.id} className="w-[300px] flex flex-col gap-1 overflow-hidden  border border-[--bordercolor] rounded-xl p-3">
 
                                 {/* Image & Badge Area */}
-                                <div className="relative flex items-center justify-center w-full h-[180px] mb-2">
+                                <div className="relative flex items-center justify-center w-full h-[150px]  lg:h-[180px] mb-2">
                                     <img
                                         src={product.image}
                                         alt={product.title[language]}
@@ -218,7 +223,7 @@ function HeadPhonesProducts() {
                                     </span>
 
                                     {/* زر المفضلة */}
-                                    <div className="wishlist-btn absolute top-0 end-0 pl-2 pr-2">
+                                    <div className="absolute top-0 pl-2 pr-2 wishlist-btn end-0">
                                         {wishlist.some((item) => item.id === product.id) ? (
                                             <FaHeart
                                                 size={20}
@@ -270,7 +275,9 @@ function HeadPhonesProducts() {
                                             </a>
 
                                             {/* Add to Cart Button */}
-                                            <button className="add-to-cart-btn w-full bg-white border border-[--maincolor] text-[--maincolor]  rounded-md py-1.5 flex items-center justify-center gap-1.5 text-sm font-semibold">
+                                            <button
+                                                onClick={addTocartMessage}
+                                                className="add-to-cart-btn w-full bg-white border border-[--maincolor] text-[--maincolor]  rounded-md py-1.5 flex items-center justify-center gap-1.5 text-sm font-semibold">
                                                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth="2">
                                                     <path strokeLinecap="round" strokeLinejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
                                                 </svg>

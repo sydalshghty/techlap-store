@@ -7,8 +7,8 @@ function App() {
   const language = useTranslation();
   return (
     <>
-      <Toaster position={language === 'en' ? 'top-right' : 'top-left'} toastOptions={{
-        style: { direction: language === "ar" ? "rtl" : "ltr" },
+      <Toaster position="top-center" toastOptions={{
+        style: { direction: language === "ar" ? "rtl" : "ltr", textAlign: 'center' },
       }} />
       <Header />
       <Routes>
