@@ -1,7 +1,10 @@
 import CategoryNavbar from "../component/Category-Navbar";
 import HeroSlider from "../component/Hero-Slider";
 import AllCategoriesSlider from "../component/all-categories-slider";
-import HeadPhonesProducts from "../component/HeadPhones-Products";
+import GlobalProductsSection from "../component/Global-Products-Section";
+import { headPhonesProducts } from "../data/headphones-products";
+import { mobilesPhonesProducts } from "../data/mobilephones-products";
+
 import PromoBanners from "../component/promo-banners";
 import Brands from "../component/brands";
 import NewArrivalsProducts from "../component/newArrivals-Products";
@@ -12,13 +15,16 @@ import OffersProducts from "../component/offers-products";
 import FeatureTechlap from "../component/feature-techlap";
 import Footer from "../component/footer";
 
+import { useTranslation } from "react-i18next";
 function Home() {
+    const { t } = useTranslation();
     return (
         <div className="home-page">
             <CategoryNavbar />
             <HeroSlider />
             <AllCategoriesSlider />
-            <HeadPhonesProducts />
+            <GlobalProductsSection title={t("headmobiles")} products={mobilesPhonesProducts} />
+            <GlobalProductsSection title={t("headPhones")} products={headPhonesProducts} />
             {/*<OffersProducts />
              <OffersProducts />
             <PromoBanners />
