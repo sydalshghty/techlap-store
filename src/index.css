@@ -179,3 +179,7 @@ ul{
   background-color: var(--maincolor);
   color: white;
 }
+
+.global-section-products{
+  scroll-margin-top: 120px;
+}

@@ -23,9 +23,9 @@ function Home() {
             <CategoryNavbar />
             <HeroSlider />
             <AllCategoriesSlider />
-            <GlobalProductsSection title={t("headmobiles")} products={mobilesPhonesProducts} />
-            <GlobalProductsSection title={t("headPhones")} products={headPhonesProducts} />
-            <GlobalProductsSection title={t("titlePC")} products={PCProducts} />
+            <GlobalProductsSection id={'mobiles'} title={t("headmobiles")} products={mobilesPhonesProducts} />
+            <GlobalProductsSection id={'headphones'} title={t("headPhones")} products={headPhonesProducts} />
+            <GlobalProductsSection id={'pc'} title={t("titlePC")} products={PCProducts} />
             {/*<OffersProducts />
              <OffersProducts />
             <PromoBanners />
@@ -37,6 +37,7 @@ function Home() {
             <OffersProducts />
             <FeatureTechlap />
             <Footer /> */}
+            <Footer />
         </div>
     )
 }

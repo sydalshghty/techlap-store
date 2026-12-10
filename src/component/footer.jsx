@@ -1,6 +1,12 @@
 import logo_en from "../assets/techlap-logo-en.svg";
 import logo_ar from "../assets/techlap-logo-ar.svg";
+import { useTranslation } from "react-i18next";
 export default function Footer() {
+    const { t, i18n } = useTranslation();
+    const language = i18n.resolvedLanguage;
+    const aboutcompany_links = t('aboutcompany_links', { returnObjects: true }) || [];
+    const categoriesList = t('categories', { returnObjects: true }) || [];
+
     const footerInformation = {
         logo_en: logo_en,
         logo_ar: logo_ar,
@@ -8,7 +14,7 @@ export default function Footer() {
                             end laptops, custom gaming hardware, displays, and
                             genuine peripherals with official agency warranty.`
         ,
-        description_ar: `الوجهة الأولى في المملكة والخليج لأحدث أجهزة اللابتوب
+        description_ar: `الوجهة الأولى في المملكة والخليج لأحدث أجهزة اللابتوب                                                                                                             
                             الاحترافية، عتاد الألعاب، شاشات العرض والملحقات الأصلية
                             بضمان رسمي وأسعار تنافسية.`
         ,
@@ -63,114 +69,56 @@ export default function Footer() {
     }
 
     return (
-        <footer className="bg-[#050811] text-slate-300 font-sans pt-14 pb-8 border-t border-slate-900">
+        <footer
+            dir={language === 'en' ? 'ltr' : 'rtl'}
+            className="bg-[#050811] text-slate-300 font-sans pt-14 pb-8 border-t border-slate-900">
             <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
 
-                {/* ================= TOP SECTION (4 COLUMNS) ================= */}
                 <div className="grid grid-cols-1 gap-10 pb-12 border-b md:grid-cols-2 lg:grid-cols-4 lg:gap-8 border-slate-800/60">
 
-                    {/* Column 1: Brand Info & App Downloads (Right-most in RTL) */}
                     <div className="flex flex-col space-y-4">
                         {/* Logo */}
-                        <div className="flex items-center space-x-3 rtl:space-x-reverse">
-                            <div className="w-10 h-10 rounded-xl bg-[#0091ff] flex items-center justify-center text-white shadow-lg shadow-sky-500/20">
-                                <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                                    <path d="M4 5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H4zm0 2h16v8H4V7zm-2 11a1 1 0 0 0 0 2h20a1 1 0 1 0 0-2H2z" />
-                                </svg>
-                            </div>
-                            <span className="text-2xl font-black tracking-wide text-white">
-                                تيك<span className="text-[#0091ff]">ـلاب</span>
-                            </span>
+                        <div className="flex items-start justify-start">
+                            <img src={t("logo")} alt="logo" fetchPriority="high" loading="eager" className="object-contain w-full h-full" />
                         </div>
 
                         {/* Description */}
                         <p className="text-sm font-normal leading-relaxed text-slate-400">
-                            الوجهة الأولى في المملكة والخليج لأحدث أجهزة اللابتوب الاحترافية، عتاد الألعاب، شاشات العرض والملحقات الأصلية بضمان رسمي وأسعار تنافسية.
+                            {t("footer-description")}
                         </p>
-
-                        {/* App Store Buttons */}
-                        <div className="pt-2">
-                            <p className="mb-3 text-sm font-semibold text-white">حمل تطبيق تيك لاب:</p>
-                            <div className="flex flex-wrap gap-2.5">
-                                {/* App Store */}
-                                <a
-                                    href="#app-store"
-                                    className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-[#0b1120] border border-slate-800 hover:border-slate-700 hover:bg-slate-900 transition-all text-white text-right"
-                                >
-                                    <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                                        <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.61-.75 1.04-1.8 0.92-2.87-.9.04-2 .6-2.64 1.36-.57.65-1.06 1.73-.93 2.76 1.01.08 2.03-.5 2.65-1.25z" />
-                                    </svg>
-                                    <div className="flex flex-col text-left">
-                                        <span className="text-[9px] uppercase tracking-wider text-slate-400 leading-none">Download on</span>
-                                        <span className="text-xs font-semibold leading-tight">App Store</span>
-                                    </div>
-                                </a>
-
-                                {/* Google Play */}
-                                <a
-                                    href="#google-play"
-                                    className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-[#0b1120] border border-slate-800 hover:border-slate-700 hover:bg-slate-900 transition-all text-white text-right"
-                                >
-                                    <svg className="w-5 h-5" viewBox="0 0 24 24">
-                                        <path fill="#4285F4" d="M22.018 13.298l-3.93-2.28-3.41 3.41 3.41 3.41 3.93-2.27a1.47 1.47 0 0 0 0-2.27z" />
-                                        <path fill="#EA4335" d="M1.388.75A2.32 2.32 0 0 0 1 2.228v19.544a2.3 2.3 0 0 0 .388 1.478l.08.07 10.95-10.95v-.26L1.468.68l-.08.07z" />
-                                        <path fill="#FBBC04" d="M14.678 14.428l-3.26-3.26L1.388 23.25c.53.56 1.43.63 2.29.14l11-6.38v-.01.002z" />
-                                        <path fill="#34A853" d="M14.678 9.572l-11-6.38c-.86-.49-1.76-.42-2.29.14l10.03 10.03 3.26-3.79z" />
-                                    </svg>
-                                    <div className="flex flex-col text-left">
-                                        <span className="text-[9px] uppercase tracking-wider text-slate-400 leading-none">GET IT ON</span>
-                                        <span className="text-xs font-semibold leading-tight">Google Play</span>
-                                    </div>
-                                </a>
-                            </div>
-                        </div>
                     </div>
 
-                    {/* Column 2: About Company (عن الشركة) */}
+                    {/*About Company*/}
                     <div>
-                        <h3 className="mb-4 text-base font-bold text-white">عن الشركة</h3>
+                        <h3 className="mb-4 text-base font-bold text-white">{t("aboutcompany_title")}</h3>
                         <ul className="space-y-2.5 text-sm">
-                            {[
-                                "من نحن",
-                                "خدمات الصيانة والترقية",
-                                "سياسة الخصوصية",
-                                "الشروط والأحكام",
-                                "سياسة الاستبدال والاسترجاع",
-                                "الأسئلة الشائعة (FAQ)",
-                            ].map((item, index) => (
-                                <li key={index}>
-                                    <a href={`#${item}`} className="text-slate-400 hover:text-[#0091ff] transition-colors">
-                                        {item}
-                                    </a>
-                                </li>
-                            ))}
+                            {aboutcompany_links.map((link, index) => {
+                                return (
+                                    <li key={link.id}>
+                                        <a href={link.href}>{t(`${link.name}`)}</a>
+                                    </li>
+                                )
+                            })}
                         </ul>
                     </div>
 
-                    {/* Column 3: Categories (التصنيفات) */}
+                    {/*Categories*/}
                     <div>
-                        <h3 className="mb-4 text-base font-bold text-white">التصنيفات</h3>
+                        <h3 className="mb-4 text-base font-bold text-white">{t("btncategories")}</h3>
                         <ul className="space-y-2.5 text-sm">
-                            {[
-                                "لابتوبات الألعاب (Gaming)",
-                                "لابتوبات الأعمال والطلاب",
-                                "شاشات العرض الاحترافية",
-                                "لوحات المفاتيح والماوسات",
-                                "ذواكر التخزين SSD والرامات",
-                                "كوابل وشواحن سريعة",
-                            ].map((category, index) => (
-                                <li key={index}>
-                                    <a href={`#${category}`} className="text-slate-400 hover:text-[#0091ff] transition-colors">
-                                        {category}
-                                    </a>
-                                </li>
-                            ))}
+                            {categoriesList.map((category, index) => {
+                                return (
+                                    <li key={category.id}>
+                                        <a href={category.href}>{t(`${category.name}`)}</a>
+                                    </li>
+                                )
+                            })}
                         </ul>
                     </div>
 
-                    {/* Column 4: Contact Us & Social Links (Far Left in RTL) */}
+                    {/*Contact Us & Social Links*/}
                     <div>
-                        <h3 className="mb-4 text-base font-bold text-white">تواصل معنا</h3>
+                        <h3 className="mb-4 text-base font-bold text-white">{t("Contact_title")}</h3>
                         <ul className="space-y-3 text-sm">
                             {/* Email */}
                             <li className="flex items-center space-x-2.5 rtl:space-x-reverse text-slate-400">
@@ -178,7 +126,7 @@ export default function Footer() {
                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                                 </svg>
                                 <a href="mailto:support@techlap-store.com" dir="ltr" className="transition-colors hover:text-white">
-                                    support@techlap-store.com
+                                    {t("email")}
                                 </a>
                             </li>
 
@@ -187,7 +135,7 @@ export default function Footer() {
                                 <svg className="w-4 h-4 text-[#0091ff] flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                                 </svg>
-                                <span dir="ltr" className="transition-colors cursor-pointer hover:text-white">+966 800 244 8888</span>
+                                <span dir="ltr" className="transition-colors cursor-pointer hover:text-white">{t("phone")}</span>
                             </li>
 
                             {/* WhatsApp */}
@@ -195,7 +143,7 @@ export default function Footer() {
                                 <svg className="flex-shrink-0 w-4 h-4 text-emerald-500" fill="currentColor" viewBox="0 0 24 24">
                                     <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z" />
                                 </svg>
-                                <span dir="ltr" className="transition-colors cursor-pointer hover:text-white">+966 50 123 4567</span>
+                                <span dir="ltr" className="transition-colors cursor-pointer hover:text-white">{t("phone")}</span>
                             </li>
 
                             {/* Working Hours */}
@@ -204,14 +152,14 @@ export default function Footer() {
                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                                 </svg>
                                 <span className="text-xs leading-relaxed">
-                                    خدمة العملاء: السبت - الخميس (9:00 ص - 10:00 م)
+                                    {t("customer_support")}
                                 </span>
                             </li>
                         </ul>
 
                         {/* Social Media Links */}
                         <div className="pt-5">
-                            <p className="mb-3 text-xs font-semibold text-white">تابعنا على شبكات التواصل:</p>
+                            <p className="mb-3 text-xs font-semibold text-white">{t("social_media_title")}</p>
                             <div className="flex items-center space-x-2 rtl:space-x-reverse">
                                 {/* Youtube */}
                                 <a href="#yt" className="w-8 h-8 rounded-full bg-[#0e1628] flex items-center justify-center text-slate-400 hover:text-white hover:bg-red-600 transition-all">
@@ -242,48 +190,10 @@ export default function Footer() {
                     </div>
 
                 </div>
-
-                {/* ================= MIDDLE SECTION (PAYMENT & TAX INFO) ================= */}
-                <div className="flex flex-col items-center justify-between gap-5 py-6 text-xs lg:flex-row text-slate-400">
-
-                    {/* Payment Methods (Right Side in RTL) */}
-                    <div className="flex flex-wrap items-center justify-center gap-2 lg:justify-start">
-                        <span className="ml-2 font-semibold text-white">نقبل الدفع عبر:</span>
-
-                        {/* Payment Badges */}
-                        <span className="px-2.5 py-1 rounded-md bg-[#0a101f] border border-slate-800 text-slate-300 font-medium">
-                            مدى Mada
-                        </span>
-                        <span className="px-2.5 py-1 rounded-md bg-[#0a101f] border border-slate-800 text-slate-300 font-medium">
-                            Visa
-                        </span>
-                        <span className="px-2.5 py-1 rounded-md bg-[#0a101f] border border-slate-800 text-slate-300 font-medium">
-                            MasterCard
-                        </span>
-                        <span className="px-2.5 py-1 rounded-md bg-[#0a101f] border border-slate-800 text-slate-300 font-medium">
-                            Apple Pay
-                        </span>
-                        <span className="px-2.5 py-1 rounded-md bg-[#0a101f] border border-slate-800 text-slate-300 font-medium">
-                            Tabby
-                        </span>
-                        <span className="px-2.5 py-1 rounded-md bg-[#0a101f] border border-slate-800 text-slate-300 font-medium">
-                            Tamara
-                        </span>
-                    </div>
-
-                    {/* Legal / CR & VAT (Left Side in RTL) */}
-                    <div className="flex items-center space-x-2 text-center rtl:space-x-reverse text-slate-400 lg:text-left">
-                        <span>السجل التجاري: 1010884920</span>
-                        <span className="text-slate-600">|</span>
-                        <span>الرقم الضريبي: 310948392000003</span>
-                    </div>
-
-                </div>
-
                 {/* ================= BOTTOM SECTION (COPYRIGHT) ================= */}
                 <div className="pt-4 text-xs text-center border-t border-slate-900 text-slate-500">
                     <p>
-                        جميع الحقوق محفوظة © 2025 متجر تيك لاب للتقنية والتجارة (.TechLap Trading Co)
+                        {t("rights_description")}
                     </p>
                 </div>
 

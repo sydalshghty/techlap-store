@@ -1,4 +1,5 @@
 {
+    "logo": "/techlap-logo-en.svg",
     "topheader": {
         "support": "Technical Support: 8000-244-8888",
         "shipping": "Free shipping on orders over 500 EGP",
@@ -23,54 +24,63 @@
         {
             "id": 1,
             "name_en": "Headphones",
+            "name": "Headphones",
             "img": "/Head-Phones-img.png",
-            "href": "#"
+            "href": "#headphones"
         },
         {
             "id": 2,
             "name_en": "Mobiles",
+            "name": "Mobiles",
             "img": "/Mobiles-img.png",
-            "href": "#"
+            "href": "#mobiles"
         },
         {
             "id": 3,
             "name_en": "PC",
+            "name": "PC",
             "img": "/PC-img.png",
-            "href": "#"
+            "href": "#pc"
         },
         {
             "id": 4,
             "name_en": "Televisions",
+            "name": "Televisions",
             "img": "/Televisions.png",
             "href": "#"
         },
         {
             "id": 5,
             "name_en": "Wearables",
+            "name": "Wearables",
             "img": "/Wearables.png",
             "href": "#"
         },
         {
             "id": 6,
             "name_en": "Laptops",
+            "name": "Laptops",
             "img": "/Laptops.png",
             "href": "#"
         },
         {
             "id": 7,
             "name_en": "Mobile Accessories",
+            "name": "Mobile Accessories",
             "img": "/Mobiles-accessories.png",
             "href": "#"
         },
         {
             "id": 8,
             "name_en": "Tablet",
+            "name": "Tablet",
             "img": "/tablets.png",
             "href": "#"
         },
         {
             "id": 9,
             "name_en": "Speakers",
+            "name": "Speakers",
             "img": "/Speakers.png",
             "href": "#"
         }
@@ -103,5 +113,45 @@
     "removedFromWishlist": "Product removed from your wishlist",
     "addToCartMessage": "Product added to your cart successfully!",
     "headmobiles": "Mobiles",
-    "titlePC": "PC"
+    "titlePC": "PC",
+    "footer-description": "The kingdom's leading premier destination for high-end laptops, custom gaming hardware, displays, and genuine peripherals with official agency warranty.",
+    "aboutcompany_title": "About Company",
+    "aboutcompany_links": [
+        {
+            "id": 1,
+            "href": "#",
+            "name": "About TechLap"
+        },
+        {
+            "id": 2,
+            "href": "#",
+            "name": "Maintenance & Upgrade Services"
+        },
+        {
+            "id": 3,
+            "href": "#",
+            "name": "Privacy Policy"
+        },
+        {
+            "id": 4,
+            "href": "#",
+            "name": "Terms of Service & Warranty"
+        },
+        {
+            "id": 5,
+            "href": "#",
+            "name": "Return & Refund Policy"
+        },
+        {
+            "id": 6,
+            "href": "#",
+            "name": "Frequently Asked Questions (FAQ)"
+        }
+    ],
+    "Contact_title": "Contact Support",
+    "email": "support@techlap-store.com",
+    "phone": "+966 800 244 8888",
+    "customer_support": "Customer Service: Saturday – Thursday (9:00 AM to 10:00 PM)",
+    "social_media_title": "Follow Us:",
+    "rights_description": "All Rights Reserved © 2026 TechLap Trading Co."
 }

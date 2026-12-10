@@ -56,7 +56,7 @@ const CategoryNavbar = ({ onClose }) => {
                                         className="!w-auto flex items-center"
                                     >
                                         <a
-                                            href="#"
+                                            href={category.href}
                                             className="text-[12px] font-medium text-[var(--textcolor2)] hover:text-[var(--maincolor)] whitespace-nowrap transition-colors py-2 block cursor-pointer"
                                         >
                                             {language === 'en' ? category.name_en : category.name_ar}

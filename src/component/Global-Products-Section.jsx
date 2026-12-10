@@ -11,7 +11,7 @@ import {
 import { FaHeart, FaWhatsapp } from "react-icons/fa";
 import { useState, useRef, useEffect } from "react";
 import toast from "react-hot-toast";
-function GlobalProductsSection({ title, products = [] }) {
+function GlobalProductsSection({ id, title, products = [] }) {
     const { t, i18n } = useTranslation();
     const swiperRef = useRef(null);
 
@@ -60,8 +60,9 @@ function GlobalProductsSection({ title, products = [] }) {
     }
     return (
         <section
+            id={`${id}`}
             dir={direction}
-            className="w-full h-full pt-2 pb-2 offers-products"
+            className="w-full h-full pt-2 pb-2 offers-products global-section-products"
         >
             <div className="container w-full h-full">
                 <div className="flex items-center justify-between w-full mb-2">

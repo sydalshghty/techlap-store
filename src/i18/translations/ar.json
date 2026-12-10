@@ -1,4 +1,5 @@
 {
+    "logo": "/techlap-logo-ar.svg",
     "topheader": {
         "support": "الدعم الفني: 8000-244-8888",
         "shipping": "شحن مجاني للطلبات فوق 500 جنيه",
@@ -22,54 +23,63 @@
         {
             "id": 1,
             "name_ar": "سماعات",
+            "name": "سماعات",
             "img": "/Head-Phones-img.png",
-            "href": "#"
+            "href": "#headphones"
         },
         {
             "id": 2,
             "name_ar": "موبيلات",
+            "name": "موبيلات",
             "img": "/Mobiles-img.png",
-            "href": "#"
+            "href": "#mobiles"
         },
         {
             "id": 3,
             "name_ar": "عالم الكمبيوتر",
+            "name": "عالم الكمبيوتر",
             "img": "/PC-img.png",
-            "href": "#"
+            "href": "#pc"
         },
         {
             "id": 4,
             "name_ar": "تلفزيونات",
+            "name": "تلفزيونات",
             "img": "/Televisions.png",
             "href": "#"
         },
         {
             "id": 5,
             "name_ar": "ساعات ذكية",
+            "name": "ساعات ذكية",
             "img": "/Wearables.png",
             "href": "#"
         },
         {
             "id": 6,
             "name_ar": "لابتوب",
+            "name": "لابتوب",
             "img": "/Laptops.png",
             "href": "#"
         },
         {
             "id": 7,
             "name_ar": "اكسسورات الموبيلات",
+            "name": "اكسسورات الموبيلات",
             "img": "/Mobiles-accessories.png",
             "href": "#"
         },
         {
             "id": 8,
             "name_ar": "تابلت",
+            "name": "تابلت",
             "img": "/tablets.png",
             "href": "#"
         },
         {
             "id": 9,
             "name_ar": "سبيكر",
+            "name": "سبيكر",
             "img": "/Speakers.png",
             "href": "#"
         }
@@ -103,5 +113,45 @@
     "removedFromWishlist": "تم حذف المنتج من قائمة المنتجات المفضلة",
     "addToCartMessage": "تمت إضافة المنتج إلى عربة التسوق بنجاح",
     "headmobiles": "موبيلات",
-    "titlePC": "عالم الكمبيوتر"
+    "titlePC": "عالم الكمبيوتر",
+    "footer-description": "الوجهة الأولى في مصر لأحدث أجهزة اللابتوب الاحترافية، عتاد الألعاب، شاشات العرض والملحقات الأصلية  بضمان رسمي وأسعار تنافسية",
+    "aboutcompany_title": "عن الشركة",
+    "aboutcompany_links": [
+        {
+            "id": 1,
+            "href": "#",
+            "name": "من نحن"
+        },
+        {
+            "id": 2,
+            "href": "#",
+            "name": "خدمات الصيانة والترقية"
+        },
+        {
+            "id": 3,
+            "href": "#",
+            "name": "سياسة الخصوصية"
+        },
+        {
+            "id": 4,
+            "href": "#",
+            "name": "الشروط والأحكام"
+        },
+        {
+            "id": 5,
+            "href": "#",
+            "name": "سياسة الاستبدال والاسترجاع"
+        },
+        {
+            "id": 6,
+            "href": "#",
+            "name": "الأسئلة الشائعة"
+        }
+    ],
+    "Contact_title": "تواصل معنا",
+    "email": "support@techlap-store.com",
+    "phone": "+966 800 244 8888",
+    "customer_support": " خدمة العملاء: السبت - الخميس (9:00 ص - 10:00 م)",
+    "social_media_title": "تابعنا:",
+    "rights_description": "جميع الحقوق محفوظة © 2026 متجر تيك لاب للتقنية والتجارة (TechLap Trading Co.)"
 }
