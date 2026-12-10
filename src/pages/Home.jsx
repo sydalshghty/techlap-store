@@ -4,7 +4,7 @@ import AllCategoriesSlider from "../component/all-categories-slider";
 import GlobalProductsSection from "../component/Global-Products-Section";
 import { headPhonesProducts } from "../data/headphones-products";
 import { mobilesPhonesProducts } from "../data/mobilephones-products";
-
+import { PCProducts } from "../data/PC-Products";
 import PromoBanners from "../component/promo-banners";
 import Brands from "../component/brands";
 import NewArrivalsProducts from "../component/newArrivals-Products";
@@ -25,6 +25,7 @@ function Home() {
             <AllCategoriesSlider />
             <GlobalProductsSection title={t("headmobiles")} products={mobilesPhonesProducts} />
             <GlobalProductsSection title={t("headPhones")} products={headPhonesProducts} />
+            <GlobalProductsSection title={t("titlePC")} products={PCProducts} />
             {/*<OffersProducts />
              <OffersProducts />
             <PromoBanners />
