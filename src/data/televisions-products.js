@@ -47,18 +47,6 @@ export const TelevisinsProducts = [
     },
     {
         id: 4,
-        badge: { type: 'offers', en: '24%', ar: '24%' },
-        title: {
-            en: `Samsung 65 Inch Crystal UHD TV, U8000H, 4K, Crystal Processor, 4K Upscaling, Q-Symphony,Samsung TV Plus, Secured by Knox, UA65U8000HUXEG(2026 Model)`,
-            ar: `تلفزيون كريستال UHD مقاس 65 بوصة U8000H بدقة 4K بمعالج كريستال تقنية رفع الدقة إلى 4K تقنية كيو-سيمفوني ومحتوى مجاني عبر سامسونج تي في بلس مع حماية نوكس من سامسونج، إصدار (2026) موديل UA65U8000HUXEG`
-        },
-        price: '24,999',
-        oldPrice: '32,999',
-        currency: { en: 'EGP', ar: 'جنيه' },
-        image: ProductImg4
-    },
-    {
-        id: 5,
         badge: { type: 'offers', en: '5%', ar: '5%' },
         title: {
             en: `Xiaomi A-32-2025TV HD 2025 Google Assistant TV, 32-Inch Screen Size Google TV platform built-in receiver, metal finish Dolby Atoms 2 years local warranty`,
@@ -68,6 +56,18 @@ export const TelevisinsProducts = [
         oldPrice: '7,999',
         currency: { en: 'EGP', ar: 'جنيه' },
         image: ProductImg5
+    },
+    {
+        id: 5,
+        badge: { type: 'offers', en: '24%', ar: '24%' },
+        title: {
+            en: `Samsung 65 Inch Crystal UHD TV, U8000H, 4K, Crystal Processor, 4K Upscaling, Q-Symphony,Samsung TV Plus, Secured by Knox, UA65U8000HUXEG(2026 Model)`,
+            ar: `تلفزيون كريستال UHD مقاس 65 بوصة U8000H بدقة 4K بمعالج كريستال تقنية رفع الدقة إلى 4K تقنية كيو-سيمفوني ومحتوى مجاني عبر سامسونج تي في بلس مع حماية نوكس من سامسونج، إصدار (2026) موديل UA65U8000HUXEG`
+        },
+        price: '24,999',
+        oldPrice: '32,999',
+        currency: { en: 'EGP', ar: 'جنيه' },
+        image: ProductImg4
     },
     {
         id: 6,

@@ -47,42 +47,42 @@
             "name_en": "Televisions",
             "name": "Televisions",
             "img": "/Televisions.png",
-            "href": "#"
+            "href": "#televisions"
         },
         {
             "id": 5,
             "name_en": "Wearables",
             "name": "Wearables",
             "img": "/Wearables.png",
-            "href": "#"
+            "href": "#wearables"
         },
         {
             "id": 6,
             "name_en": "Laptops",
             "name": "Laptops",
             "img": "/Laptops.png",
-            "href": "#"
+            "href": "#laptops"
         },
         {
             "id": 7,
             "name_en": "Mobile Accessories",
             "name": "Mobile Accessories",
             "img": "/Mobiles-accessories.png",
-            "href": "#"
+            "href": "#mobile-accessories"
         },
         {
             "id": 8,
             "name_en": "Tablet",
             "name": "Tablet",
             "img": "/tablets.png",
-            "href": "#"
+            "href": "#tablets"
         },
         {
             "id": 9,
             "name_en": "Speakers",
             "name": "Speakers",
             "img": "/Speakers.png",
-            "href": "#"
+            "href": "#speakers"
         }
     ],
     "dailydeals": "Daily Deals",
@@ -153,5 +153,11 @@
     "phone": "+966 800 244 8888",
     "customer_support": "Customer Service: Saturday – Thursday (9:00 AM to 10:00 PM)",
     "social_media_title": "Follow Us:",
-    "rights_description": "All Rights Reserved © 2026 TechLap Trading Co."
+    "rights_description": "All Rights Reserved © 2026 TechLap Trading Co.",
+    "titleTelevisions": "Televisions",
+    "titleWatches": "Wearables",
+    "titleLaptops": "Laptops",
+    "titleMobileAccessories": "Mobile Accessories",
+    "titleTablets": "Tablet",
+    "titleSpeakers": "Speakers"
 }

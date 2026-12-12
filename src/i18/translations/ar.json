@@ -46,42 +46,42 @@
             "name_ar": "تلفزيونات",
             "name": "تلفزيونات",
             "img": "/Televisions.png",
-            "href": "#"
+            "href": "#televisions"
         },
         {
             "id": 5,
             "name_ar": "ساعات ذكية",
             "name": "ساعات ذكية",
             "img": "/Wearables.png",
-            "href": "#"
+            "href": "#wearables"
         },
         {
             "id": 6,
             "name_ar": "لابتوب",
             "name": "لابتوب",
             "img": "/Laptops.png",
-            "href": "#"
+            "href": "#laptops"
         },
         {
             "id": 7,
             "name_ar": "اكسسورات الموبيلات",
             "name": "اكسسورات الموبيلات",
             "img": "/Mobiles-accessories.png",
-            "href": "#"
+            "href": "#mobile-accessories"
         },
         {
             "id": 8,
             "name_ar": "تابلت",
             "name": "تابلت",
             "img": "/tablets.png",
-            "href": "#"
+            "href": "#tablets"
         },
         {
             "id": 9,
             "name_ar": "سبيكر",
             "name": "سبيكر",
             "img": "/Speakers.png",
-            "href": "#"
+            "href": "#speakers"
         }
     ],
     "title-category": "تسوق حسب الفئة",
@@ -153,5 +153,11 @@
     "phone": "+966 800 244 8888",
     "customer_support": " خدمة العملاء: السبت - الخميس (9:00 ص - 10:00 م)",
     "social_media_title": "تابعنا:",
-    "rights_description": "جميع الحقوق محفوظة © 2026 متجر تيك لاب للتقنية والتجارة (TechLap Trading Co.)"
+    "rights_description": "جميع الحقوق محفوظة © 2026 متجر تيك لاب للتقنية والتجارة (TechLap Trading Co.)",
+    "titleTelevisions": "تلفزيونات",
+    "titleWatches": "ساعات ذكية",
+    "titleLaptops": "لابتوبات",
+    "titleMobileAccessories": "اكسسوارات الموبيلات",
+    "titleTablets": "تابلت",
+    "titleSpeakers": "سبيكر"
 }

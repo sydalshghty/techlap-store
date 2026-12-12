@@ -41,10 +41,10 @@ import SpeakerMobile_ar from "../assets/speaker-banner-mobile-ar.jpg";
 const banners = [
     { id: 1, imgLaptop_en: HeadPhonesLaptops_en, imgLaptop_ar: HeadPhonesLaptops_ar, imgMobile_en: HeadPhonesMobile_en, imgMobile_ar: HeadPhonesMobile_ar, href: "#headphones" },
     { id: 2, imgLaptop_en: MobileLaptops_en, imgLaptop_ar: MobileLaptops_ar, imgMobile_en: MobilesMobile_en, imgMobile_ar: MobilesMobile_ar, href: "#mobiles" },
-    { id: 3, imgLaptop_en: TabletLaptops_en, imgLaptop_ar: TabletLaptops_ar, imgMobile_en: TabletMobile_en, imgMobile_ar: TabletMobile_ar, href: "#" },
+    { id: 3, imgLaptop_en: TabletLaptops_en, imgLaptop_ar: TabletLaptops_ar, imgMobile_en: TabletMobile_en, imgMobile_ar: TabletMobile_ar, href: "#tablets" },
     { id: 4, imgLaptop_en: PCBannerLaptops_en, imgLaptop_ar: PCBannerLaptops_ar, imgMobile_en: PCMobile_en, imgMobile_ar: PCMobile_ar, href: "#pc" },
-    { id: 5, imgLaptop_en: SmartPhonesLaptops_en, imgLaptop_ar: SmartPhonesLaptops_ar, imgMobile_en: SmartPhonesMobile_en, imgMobile_ar: SmartPhonesMobile_ar, href: "#" },
-    { id: 6, imgLaptop_en: SpeakerLaptops_en, imgLaptop_ar: SpeakerLaptops_ar, imgMobile_en: SpeakerMobile_en, imgMobile_ar: SpeakerMobile_ar, href: "#" },
+    { id: 5, imgLaptop_en: SmartPhonesLaptops_en, imgLaptop_ar: SmartPhonesLaptops_ar, imgMobile_en: SmartPhonesMobile_en, imgMobile_ar: SmartPhonesMobile_ar, href: "#wearables" },
+    { id: 6, imgLaptop_en: SpeakerLaptops_en, imgLaptop_ar: SpeakerLaptops_ar, imgMobile_en: SpeakerMobile_en, imgMobile_ar: SpeakerMobile_ar, href: "#speakers" },
 ]
 
 function HeroSlider() {

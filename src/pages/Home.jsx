@@ -5,6 +5,12 @@ import GlobalProductsSection from "../component/Global-Products-Section";
 import { headPhonesProducts } from "../data/headphones-products";
 import { mobilesPhonesProducts } from "../data/mobilephones-products";
 import { PCProducts } from "../data/PC-Products";
+import { TelevisinsProducts } from "../data/televisions-products";
+import { WatchesProducts } from "../data/watches-products";
+import { LaptopsProducts } from "../data/laptops-products";
+import { MobilesAccessoriesProducts } from "../data/mobiles-accessories-products";
+import { TabletProducts } from "../data/tablet-products";
+import { SpeakersProducts } from "../data/speakers-products";
 import PromoBanners from "../component/promo-banners";
 import Brands from "../component/brands";
 import NewArrivalsProducts from "../component/newArrivals-Products";
@@ -26,6 +32,12 @@ function Home() {
             <GlobalProductsSection id={'mobiles'} title={t("headmobiles")} products={mobilesPhonesProducts} />
             <GlobalProductsSection id={'headphones'} title={t("headPhones")} products={headPhonesProducts} />
             <GlobalProductsSection id={'pc'} title={t("titlePC")} products={PCProducts} />
+            <GlobalProductsSection id={'televisions'} title={t("titleTelevisions")} products={TelevisinsProducts} />
+            <GlobalProductsSection id={'wearables'} title={t("titleWatches")} products={WatchesProducts} />
+            <GlobalProductsSection id={'laptops'} title={t("titleLaptops")} products={LaptopsProducts} />
+            <GlobalProductsSection id={'mobile-accessories'} title={t("titleMobileAccessories")} products={MobilesAccessoriesProducts} />
+            <GlobalProductsSection id={'tablets'} title={t("titleTablets")} products={TabletProducts} />
+            <GlobalProductsSection id={'speakers'} title={t("titleSpeakers")} products={SpeakersProducts} />
             {/*<OffersProducts />
              <OffersProducts />
             <PromoBanners />
