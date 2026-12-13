@@ -4,6 +4,7 @@
 @tailwind utilities;
 
 :root{
+  --bg-page: #F8F9FA;
   --bgheader: #0F172A;
   --maincolor: #0284C7;
   --textcolor: #CBD5E1;

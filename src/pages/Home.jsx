@@ -2,15 +2,6 @@ import CategoryNavbar from "../component/Category-Navbar";
 import HeroSlider from "../component/Hero-Slider";
 import AllCategoriesSlider from "../component/all-categories-slider";
 import GlobalProductsSection from "../component/Global-Products-Section";
-import { headPhonesProducts } from "../data/headphones-products";
-import { mobilesPhonesProducts } from "../data/mobilephones-products";
-import { PCProducts } from "../data/PC-Products";
-import { TelevisinsProducts } from "../data/televisions-products";
-import { WatchesProducts } from "../data/watches-products";
-import { LaptopsProducts } from "../data/laptops-products";
-import { MobilesAccessoriesProducts } from "../data/mobiles-accessories-products";
-import { TabletProducts } from "../data/tablet-products";
-import { SpeakersProducts } from "../data/speakers-products";
 import PromoBanners from "../component/promo-banners";
 import Brands from "../component/brands";
 import NewArrivalsProducts from "../component/newArrivals-Products";
@@ -22,23 +13,37 @@ import FeatureTechlap from "../component/feature-techlap";
 import Footer from "../component/footer";
 
 import { useTranslation } from "react-i18next";
+import { allProducts } from "../data/all-products";
+
+const MobilesProducts = allProducts.filter((product) => product.category === 'mobile-phones');
+const HeadPhonesProducts = allProducts.filter((product) => product.category === 'head-phones');
+const PCProducts = allProducts.filter((product) => product.category === 'pc');
+const TelevisionsProducts = allProducts.filter((product) => product.category === 'televisions');
+const WatchesProducts = allProducts.filter((product) => product.category === 'watches');
+const LaptopsProducts = allProducts.filter((product) => product.category === 'laptops');
+const MobileAccessoriesProducts = allProducts.filter((product) => product.category === 'mobile-accessories');
+const TabletsProducts = allProducts.filter((product) => product.category === 'tablet');
+const SpeakerProducts = allProducts.filter((product) => product.category === 'speaker');
+
 function Home() {
     const { t } = useTranslation();
     return (
-        <div className="home-page">
+        <>
             <CategoryNavbar />
-            <HeroSlider />
-            <AllCategoriesSlider />
-            <GlobalProductsSection id={'mobiles'} title={t("headmobiles")} products={mobilesPhonesProducts} />
-            <GlobalProductsSection id={'headphones'} title={t("headPhones")} products={headPhonesProducts} />
-            <GlobalProductsSection id={'pc'} title={t("titlePC")} products={PCProducts} />
-            <GlobalProductsSection id={'televisions'} title={t("titleTelevisions")} products={TelevisinsProducts} />
-            <GlobalProductsSection id={'wearables'} title={t("titleWatches")} products={WatchesProducts} />
-            <GlobalProductsSection id={'laptops'} title={t("titleLaptops")} products={LaptopsProducts} />
-            <GlobalProductsSection id={'mobile-accessories'} title={t("titleMobileAccessories")} products={MobilesAccessoriesProducts} />
-            <GlobalProductsSection id={'tablets'} title={t("titleTablets")} products={TabletProducts} />
-            <GlobalProductsSection id={'speakers'} title={t("titleSpeakers")} products={SpeakersProducts} />
-            {/*<OffersProducts />
+            <div className="home-page bg-[--bg-page]">
+
+                <HeroSlider />
+                <AllCategoriesSlider />
+                <GlobalProductsSection id={'mobiles'} title={t("headmobiles")} products={MobilesProducts} />
+                <GlobalProductsSection id={'headphones'} title={t("headPhones")} products={HeadPhonesProducts} />
+                <GlobalProductsSection id={'pc'} title={t("titlePC")} products={PCProducts} />
+                <GlobalProductsSection id={'televisions'} title={t("titleTelevisions")} products={TelevisionsProducts} />
+                <GlobalProductsSection id={'wearables'} title={t("titleWatches")} products={WatchesProducts} />
+                <GlobalProductsSection id={'laptops'} title={t("titleLaptops")} products={LaptopsProducts} />
+                <GlobalProductsSection id={'mobile-accessories'} title={t("titleMobileAccessories")} products={MobileAccessoriesProducts} />
+                <GlobalProductsSection id={'tablets'} title={t("titleTablets")} products={TabletsProducts} />
+                <GlobalProductsSection id={'speakers'} title={t("titleSpeakers")} products={SpeakerProducts} />
+                {/*<OffersProducts />
              <OffersProducts />
             <PromoBanners />
             <Brands />
@@ -49,8 +54,9 @@ function Home() {
             <OffersProducts />
             <FeatureTechlap />
             <Footer /> */}
-            <Footer />
-        </div>
+                <Footer />
+            </div>
+        </>
     )
 }
 export default Home;

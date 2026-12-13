@@ -17,7 +17,7 @@ export default function AllCategoriesSlider() {
         <section className='pt-2 allcategories-slider'>
             <div
                 dir={language === 'en' ? 'ltr' : 'rtl'}
-                className="container relative w-full overflow-hidden bg-white"
+                className="container relative w-full overflow-hidden "
             >
                 <div className="flex items-center justify-between w-full mb-2">
                     <div className="w-[98%]">
