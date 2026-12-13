@@ -43,17 +43,6 @@ function Home() {
                 <GlobalProductsSection id={'mobile-accessories'} title={t("titleMobileAccessories")} products={MobileAccessoriesProducts} />
                 <GlobalProductsSection id={'tablets'} title={t("titleTablets")} products={TabletsProducts} />
                 <GlobalProductsSection id={'speakers'} title={t("titleSpeakers")} products={SpeakerProducts} />
-                {/*<OffersProducts />
-             <OffersProducts />
-            <PromoBanners />
-            <Brands />
-            <NewArrivalsProducts />
-            <TwoBannersSection />
-            <MostPopularProducts />
-            <BannerOffers />
-            <OffersProducts />
-            <FeatureTechlap />
-            <Footer /> */}
                 <Footer />
             </div>
         </>
