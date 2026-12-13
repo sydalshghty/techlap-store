@@ -1,9 +1,10 @@
 import { FaFacebookF, FaInstagram, FaYoutube, FaTiktok } from "react-icons/fa";
 import { useTranslation } from "react-i18next";
-import { Link } from "react-router-dom";
 import techlapIcon from "../assets/techlap-logo-icon.svg";
 import { FaWhatsapp } from "react-icons/fa";
 import { Mail, Phone, Clock } from "lucide-react";
+import { Link } from "react-scroll";
+
 export default function Footer() {
     const { t, i18n } = useTranslation();
     const language = i18n.resolvedLanguage;
@@ -18,7 +19,7 @@ export default function Footer() {
                 <div className="grid grid-cols-1 gap-10 pb-12 border-b md:grid-cols-2 lg:grid-cols-4 lg:gap-8 border-slate-800/60">
 
                     <div className="flex flex-col gap-2.5">
-                        <Link to={'/'} className="col-logo flex items-center gap-2.5">
+                        <Link to={'/'} smooth={true} duration={500} offset={-120} className="col-logo flex items-center gap-2.5">
                             <img src={techlapIcon} alt="logo" fetchPriority="high" loading="eager" className="object-contain w-fit h-fit" />
                             <div className="col-text-logo">
                                 <h1 className="text-[20px] lg:text-[24px]  font-extrabold font-cairo">
@@ -74,8 +75,8 @@ export default function Footer() {
                         <ul className="flex flex-col gap-1">
                             {categoriesList.map((category, index) => {
                                 return (
-                                    <li key={category.id}>
-                                        <a href={category.href} className="text-[12px] text-[--span-color] hover:text-white">{t(`${category.name}`)}</a>
+                                    <li key={category.id} className="cursor-pointer">
+                                        <Link to={category.href} smooth={true} duration={500} offset={-120}  className="text-[12px] text-[--span-color] hover:text-white">{t(`${category.name}`)}</Link>
                                     </li>
                                 )
                             })}

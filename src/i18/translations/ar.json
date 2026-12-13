@@ -25,63 +25,63 @@
             "name_ar": "سماعات",
             "name": "سماعات",
             "img": "/Head-Phones-img.png",
-            "href": "#headphones"
+            "href": "headphones"
         },
         {
             "id": 2,
             "name_ar": "موبيلات",
             "name": "موبيلات",
             "img": "/Mobiles-img.png",
-            "href": "#mobiles"
+            "href": "mobiles"
         },
         {
             "id": 3,
             "name_ar": "عالم الكمبيوتر",
             "name": "عالم الكمبيوتر",
             "img": "/PC-img.png",
-            "href": "#pc"
+            "href": "pc"
         },
         {
             "id": 4,
             "name_ar": "تلفزيونات",
             "name": "تلفزيونات",
             "img": "/Televisions.png",
-            "href": "#televisions"
+            "href": "televisions"
         },
         {
             "id": 5,
             "name_ar": "ساعات ذكية",
             "name": "ساعات ذكية",
             "img": "/Wearables.png",
-            "href": "#wearables"
+            "href": "wearables"
         },
         {
             "id": 6,
             "name_ar": "لابتوب",
             "name": "لابتوب",
             "img": "/Laptops.png",
-            "href": "#laptops"
+            "href": "laptops"
         },
         {
             "id": 7,
             "name_ar": "اكسسورات الموبيلات",
             "name": "اكسسورات الموبيلات",
             "img": "/Mobiles-accessories.png",
-            "href": "#mobile-accessories"
+            "href": "mobile-accessories"
         },
         {
             "id": 8,
             "name_ar": "تابلت",
             "name": "تابلت",
             "img": "/tablets.png",
-            "href": "#tablets"
+            "href": "tablets"
         },
         {
             "id": 9,
             "name_ar": "سبيكر",
             "name": "سبيكر",
             "img": "/Speakers.png",
-            "href": "#speakers"
+            "href": "speakers"
         }
     ],
     "title-category": "تسوق حسب الفئة",

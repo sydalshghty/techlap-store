@@ -119,7 +119,7 @@ function GlobalProductsSection({ id, title, products = [] }) {
                             slidesPerView: 2.5,
                         },
                         1024: {
-                            slidesPerView: 4,
+                            slidesPerView: 4.5,
                         },
                     }}
                     className="w-full"

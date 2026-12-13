@@ -2,14 +2,9 @@ import CategoryNavbar from "../component/Category-Navbar";
 import HeroSlider from "../component/Hero-Slider";
 import AllCategoriesSlider from "../component/all-categories-slider";
 import GlobalProductsSection from "../component/Global-Products-Section";
-import PromoBanners from "../component/promo-banners";
-import Brands from "../component/brands";
-import NewArrivalsProducts from "../component/newArrivals-Products";
 import TwoBannersSection from "../component/two-banners-section";
-import MostPopularProducts from "../component/mostPopular-products";
-import BannerOffers from "../component/banner-offers";
-import OffersProducts from "../component/offers-products";
 import FeatureTechlap from "../component/feature-techlap";
+import OneBannerSection from "../component/one-banner-section";
 import Footer from "../component/footer";
 
 import { useTranslation } from "react-i18next";
@@ -34,15 +29,18 @@ function Home() {
 
                 <HeroSlider />
                 <AllCategoriesSlider />
-                <GlobalProductsSection id={'mobiles'} title={t("headmobiles")} products={MobilesProducts} />
                 <GlobalProductsSection id={'headphones'} title={t("headPhones")} products={HeadPhonesProducts} />
-                <GlobalProductsSection id={'pc'} title={t("titlePC")} products={PCProducts} />
-                <GlobalProductsSection id={'televisions'} title={t("titleTelevisions")} products={TelevisionsProducts} />
+                <GlobalProductsSection id={'mobiles'} title={t("headmobiles")} products={MobilesProducts} />
+                <TwoBannersSection/>
+                <GlobalProductsSection id={'pc'} title={t("titlePC")} products={PCProducts} />               
                 <GlobalProductsSection id={'wearables'} title={t("titleWatches")} products={WatchesProducts} />
                 <GlobalProductsSection id={'laptops'} title={t("titleLaptops")} products={LaptopsProducts} />
+                <OneBannerSection/>
                 <GlobalProductsSection id={'mobile-accessories'} title={t("titleMobileAccessories")} products={MobileAccessoriesProducts} />
                 <GlobalProductsSection id={'tablets'} title={t("titleTablets")} products={TabletsProducts} />
-                <GlobalProductsSection id={'speakers'} title={t("titleSpeakers")} products={SpeakerProducts} />
+                <GlobalProductsSection id={'televisions'} title={t("titleTelevisions")} products={TelevisionsProducts} />
+                <GlobalProductsSection id={'speakers'} title={t("titleSpeakers")} products={SpeakerProducts} />     
+                <FeatureTechlap/>
                 <Footer />
             </div>
         </>

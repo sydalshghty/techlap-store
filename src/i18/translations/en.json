@@ -26,63 +26,63 @@
             "name_en": "Headphones",
             "name": "Headphones",
             "img": "/Head-Phones-img.png",
-            "href": "#headphones"
+            "href": "headphones"
         },
         {
             "id": 2,
             "name_en": "Mobiles",
             "name": "Mobiles",
             "img": "/Mobiles-img.png",
-            "href": "#mobiles"
+            "href": "mobiles"
         },
         {
             "id": 3,
             "name_en": "PC",
             "name": "PC",
             "img": "/PC-img.png",
-            "href": "#pc"
+            "href": "pc"
         },
         {
             "id": 4,
             "name_en": "Televisions",
             "name": "Televisions",
             "img": "/Televisions.png",
-            "href": "#televisions"
+            "href": "televisions"
         },
         {
             "id": 5,
             "name_en": "Wearables",
             "name": "Wearables",
             "img": "/Wearables.png",
-            "href": "#wearables"
+            "href": "wearables"
         },
         {
             "id": 6,
             "name_en": "Laptops",
             "name": "Laptops",
             "img": "/Laptops.png",
-            "href": "#laptops"
+            "href": "laptops"
         },
         {
             "id": 7,
             "name_en": "Mobile Accessories",
             "name": "Mobile Accessories",
             "img": "/Mobiles-accessories.png",
-            "href": "#mobile-accessories"
+            "href": "mobile-accessories"
         },
         {
             "id": 8,
             "name_en": "Tablet",
             "name": "Tablet",
             "img": "/tablets.png",
-            "href": "#tablets"
+            "href": "tablets"
         },
         {
             "id": 9,
             "name_en": "Speakers",
             "name": "Speakers",
             "img": "/Speakers.png",
-            "href": "#speakers"
+            "href": "speakers"
         }
     ],
     "dailydeals": "Daily Deals",

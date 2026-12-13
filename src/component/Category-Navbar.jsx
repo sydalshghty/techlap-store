@@ -7,7 +7,7 @@ import { Menu } from 'lucide-react';
 import DailyDealsIcon from "../assets/daily-deals-icon.svg";
 import { useTranslation } from 'react-i18next';
 import MenuCategories from "./menu-categories";
-
+import { Link } from 'react-scroll';
 
 const CategoryNavbar = ({ onClose }) => {
     const [showMenu, setShowMenu] = useState(false);
@@ -55,12 +55,15 @@ const CategoryNavbar = ({ onClose }) => {
                                         key={category.id}
                                         className="!w-auto flex items-center"
                                     >
-                                        <a
-                                            href={category.href}
+                                        <Link
+                                            to={category.href}
+                                            smooth={true}
+                                            offset={-120}
+                                            duration={500}
                                             className="text-[12px] font-medium text-[var(--textcolor2)] hover:text-[var(--maincolor)] whitespace-nowrap transition-colors py-2 block cursor-pointer"
                                         >
                                             {language === 'en' ? category.name_en : category.name_ar}
-                                        </a>
+                                        </Link>
                                     </SwiperSlide>
                                 ))}
                             </Swiper>

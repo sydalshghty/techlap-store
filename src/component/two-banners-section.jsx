@@ -1,8 +1,8 @@
-import banner_en_1 from "../assets/banner-en-1.png";
-import banner_ar_1 from "../assets/banner-ar-1.png";
-import banner_en_2 from "../assets/banner-en-2.png";
-import banner_ar_2 from "../assets/banner-ar-2.png";
-import { Link } from "react-router-dom";
+import banner_PC_1_en from "../assets/pc-banner-small-one-en.jpg";
+import banner_PC_1_ar from "../assets/pc-banner-small-one-ar.jpg";
+import banner_PC_2_en from "../assets/pc-banner-small-two-en.jpg";
+import banner_PC_2_ar from "../assets/pc-banner-small-two-ar.jpg";
+import { Link } from 'react-scroll';
 import { useTranslation } from "react-i18next";
 function TwoBannersSection() {
     const { i18n } = useTranslation();
@@ -13,11 +13,11 @@ function TwoBannersSection() {
             dir={language === 'en' ? 'ltr' : 'rtl'}
             className="w-full h-full pt-2 pb-2 two-banners-section">
             <div className="container flex w-full h-full gap-4">
-                <Link to={'###'} className="cursor-pointer col-banner">
-                    <img className="object-contain w-full h-full" src={language === 'en' ? banner_en_1 : banner_ar_1} alt="banner" fetchPriority="high" loading="eager" />
+                <Link to='pc' smooth={true} duration={500} offset={-120} className="cursor-pointer col-banner">
+                    <img className="object-contain w-full h-full" src={language === 'en' ? banner_PC_1_en : banner_PC_1_ar} alt="banner" fetchPriority="high" loading="eager" />
                 </Link>
-                <Link to={'###'} className="cursor-pointer col-banner">
-                    <img className="object-contain w-full h-full" src={language === 'en' ? banner_en_2 : banner_ar_2} alt="banner" fetchPriority="high" loading="eager" />
+                <Link to='pc' smooth={true} duration={500} offset={-120} className="cursor-pointer col-banner">
+                    <img className="object-contain w-full h-full" src={language === 'en' ? banner_PC_2_en : banner_PC_2_ar} alt="banner" fetchPriority="high" loading="eager" />
                 </Link>
             </div>
         </section>

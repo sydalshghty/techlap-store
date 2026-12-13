@@ -1,5 +1,6 @@
 import { X, ChevronRight, ChevronLeft } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import { Link } from "react-scroll";
 function MenuCategories({ onClose }) {
     const { t,i18n } = useTranslation();
     const language = i18n.resolvedLanguage
@@ -16,7 +17,7 @@ function MenuCategories({ onClose }) {
                     <ul className="flex flex-col gap-2">
                         {categoriesList.map((category,index) => {
                             return(
-                                <a key={category.id} href={category.href} className="category-li  flex items-center justify-between h-12 cursor-pointer" onClick={onClose}>
+                                <Link key={category.id} to={category.href} smooth={true} duration={500} offset={-120} className="category-li  flex items-center justify-between h-12 cursor-pointer" onClick={onClose}>
                                     <p className="pl-3 pr-3 text-[14px] font-normal text-[#0C0D0D] capitalize">{language === 'en' ? category.name_en : category.name_ar}</p>
                                     {
                                         language === "en" ?
@@ -24,7 +25,7 @@ function MenuCategories({ onClose }) {
                                             :
                                             <ChevronLeft className="pl-3 text-[#57595B]" size={32} />
                                     }
-                                </a>
+                                </Link>
                            )
                         })}
                     </ul>
