@@ -30,13 +30,13 @@ import MobileAccessoriesImg5 from "../assets/mobile-accessories-img-5.png";
 import MobileAccessoriesImg6 from "../assets/mobile-accessories-img-6.png";
 
 import PCImg1 from "../assets/PC-img-1.png";
-import PCImg2 from "../assets/PC-img-2.png";
-import PCImg3 from "../assets/PC-img-3.png";
-import PCImg4 from "../assets/PC-img-4.png";
-import PCImg5 from "../assets/PC-img-5.png";
+import PCImg2 from "../assets/Pc-img-2.png";
+import PCImg3 from "../assets/Pc-img-3.png";
+import PCImg4 from "../assets/Pc-img-4.png";
+import PCImg5 from "../assets/Pc-img-5.png";
 import PCImg6 from "../assets/PC-img-6.png";
-import PCImg7 from "../assets/PC-img-7.png";
-import PCImg8 from "../assets/PC-img-8.png";
+import PCImg7 from "../assets/Pc-img-7.png";
+import PCImg8 from "../assets/Pc-img-8.png";
 
 import SpeakerImg1 from "../assets/speaker-img-1.png";
 import SpeakerImg2 from "../assets/speaker-img-2.png";
