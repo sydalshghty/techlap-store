@@ -187,3 +187,10 @@ a{
 .global-section-products{
   scroll-margin-top: 120px;
 }
+
+@media (max-width: 768px){
+  .view-all-btn{
+    padding-left: 0px;
+    padding-right: 0px;
+  }
+}

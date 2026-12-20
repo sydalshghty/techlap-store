@@ -31,16 +31,16 @@ function Home() {
                 <AllCategoriesSlider />
                 <GlobalProductsSection id={'headphones'} title={t("headPhones")} products={HeadPhonesProducts} />
                 <GlobalProductsSection id={'mobiles'} title={t("headmobiles")} products={MobilesProducts} />
-                <TwoBannersSection/>
-                <GlobalProductsSection id={'pc'} title={t("titlePC")} products={PCProducts} />               
+                <TwoBannersSection />
+                <GlobalProductsSection id={'pc'} title={t("titlePC")} products={PCProducts} />
                 <GlobalProductsSection id={'wearables'} title={t("titleWatches")} products={WatchesProducts} />
                 <GlobalProductsSection id={'laptops'} title={t("titleLaptops")} products={LaptopsProducts} />
-                <OneBannerSection/>
+                <OneBannerSection />
                 <GlobalProductsSection id={'mobile-accessories'} title={t("titleMobileAccessories")} products={MobileAccessoriesProducts} />
                 <GlobalProductsSection id={'tablets'} title={t("titleTablets")} products={TabletsProducts} />
                 <GlobalProductsSection id={'televisions'} title={t("titleTelevisions")} products={TelevisionsProducts} />
-                <GlobalProductsSection id={'speakers'} title={t("titleSpeakers")} products={SpeakerProducts} />     
-                <FeatureTechlap/>
+                <GlobalProductsSection id={'speakers'} title={t("titleSpeakers")} products={SpeakerProducts} />
+                <FeatureTechlap />
                 <Footer />
             </div>
         </>

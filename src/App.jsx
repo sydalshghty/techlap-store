@@ -1,6 +1,7 @@
 import { Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
 import Header from "./component/Header";
+import ScrollTopBtn from "./component/Scroll-Top-Btn";
 import { Toaster } from "react-hot-toast";
 import { useTranslation } from "react-i18next";
 function App() {
@@ -14,6 +15,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />}></Route>
       </Routes>
+      <ScrollTopBtn />
     </>
   )
 }

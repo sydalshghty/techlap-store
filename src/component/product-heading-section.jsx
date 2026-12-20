@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 function ProductHeadingSection(props) {
     return (
         <div className="flex justify-between gap-4 mb-2 sm:flex-row sm:items-end heading">
@@ -7,9 +8,9 @@ function ProductHeadingSection(props) {
                 </div>
             </div>
 
-            <a href="#" className="group flex items-center gap-1 text-[--maincolor] font-medium text-[13px] lg:text-[15px] capitalize">
+            <Link to={'#'} className="view-all-btn group flex items-center gap-1 text-[--maincolor] pl-2 pr-2 font-medium text-[13px] lg:text-[15px] capitalize">
                 {props.viewAll}
-            </a>
+            </Link>
         </div>
     )
 }

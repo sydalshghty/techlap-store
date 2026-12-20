@@ -67,7 +67,7 @@ function GlobalProductsSection({ id, title, products = [] }) {
             <div className="container w-full h-full">
                 <div className="flex items-center justify-between w-full mb-2">
                     <div className="w-[98%]">
-                        <ProductHeadingSection title={title} />
+                        <ProductHeadingSection title={title} viewAll={t("view-all")} />
                     </div>
 
                     <div

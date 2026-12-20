@@ -53,7 +53,7 @@ function HeroSlider() {
     const language = i18n.resolvedLanguage;
 
     return (
-        <div className="w-full h-full mb-3 cursor-pointer hero-slider">
+        <div className="w-full h-full mb-3 cursor-pointer hero-slider" id="hero-slider">
             <div className="container w-full h-full pt-3">
                 <Swiper
                     dir={language === 'en' ? 'ltr' : 'rtl'}
