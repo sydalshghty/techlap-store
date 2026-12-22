@@ -1,5 +1,6 @@
 import { Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
+import Shop from "./pages/Shop";
 import Header from "./component/Header";
 import ScrollTopBtn from "./component/Scroll-Top-Btn";
 import WhatsappBtn from "./component/Whatsapp-Btn";
@@ -15,6 +16,7 @@ function App() {
       <Header />
       <Routes>
         <Route path="/" element={<Home />}></Route>
+        <Route path="/shop" element={<Shop />}></Route>
       </Routes>
       <ScrollTopBtn />
       <WhatsappBtn />
@@ -22,4 +24,4 @@ function App() {
   )
 }
 
-export default App
+export default App;

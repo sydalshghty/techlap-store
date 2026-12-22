@@ -17,7 +17,6 @@ export default function Footer() {
             className="bg-[#020617] pt-12 pb-8 text-white">
             <div className="container">
                 <div className="grid grid-cols-1 gap-10 pb-12 border-b md:grid-cols-2 lg:grid-cols-4 lg:gap-8 border-slate-800/60">
-
                     <div className="flex flex-col gap-2.5">
                         <Link to={'/'} smooth={true} duration={500} offset={-120} className="col-logo flex items-center gap-2.5">
                             <img src={techlapIcon} alt="logo" fetchPriority="high" loading="eager" className="object-contain w-fit h-fit" />
@@ -76,7 +75,7 @@ export default function Footer() {
                             {categoriesList.map((category, index) => {
                                 return (
                                     <li key={category.id} className="cursor-pointer">
-                                        <Link to={category.href} smooth={true} duration={500} offset={-120}  className="text-[12px] text-[--span-color] hover:text-white">{t(`${category.name}`)}</Link>
+                                        <Link to={category.href} smooth={true} duration={500} offset={-120} className="text-[12px] text-[--span-color] hover:text-white">{t(`${category.name}`)}</Link>
                                     </li>
                                 )
                             })}

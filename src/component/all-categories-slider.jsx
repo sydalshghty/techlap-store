@@ -59,19 +59,19 @@ export default function AllCategoriesSlider() {
                     {categoriesList.map((category, index) => (
                         <SwiperSlide key={category.id} className='cursor-pointer'>
                             <Link to={category.href}
-                            smooth={true}
-                            duration={500}
-                            offset={-120}
-                             className="flex flex-col items-center justify-center text-center select-none group">
+                                smooth={true}
+                                duration={500}
+                                offset={-120}
+                                className="flex flex-col items-center justify-center text-center select-none group">
                                 <div className="flex items-center justify-center w-14 h-14 lg:w-20 lg:h-20 p-0.5 bg-white border rounded-full border-slate-200">
                                     <img
                                         src={category.img}
-                                        alt={language === 'en' ? category.name_en : category.name_ar}
+                                        alt={t(`${category.name}`)}
                                         className="object-cover w-full h-full rounded-full"
                                     />
                                 </div>
                                 <span className="mt-3 text-xs font-medium  text-[#334155]">
-                                    {language === 'en' ? category.name_en : category.name_ar}
+                                    {t(`${category.name}`)}
                                 </span>
                                 <span className="mt-3 text-xs font-medium  text-[#334155]">
 
