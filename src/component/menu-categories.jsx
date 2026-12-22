@@ -18,7 +18,7 @@ function MenuCategories({ onClose }) {
                         {categoriesList.map((category,index) => {
                             return(
                                 <Link key={category.id} to={category.href} smooth={true} duration={500} offset={-120} className="category-li  flex items-center justify-between h-12 cursor-pointer" onClick={onClose}>
-                                    <p className="pl-3 pr-3 text-[14px] font-normal text-[#0C0D0D] capitalize">{language === 'en' ? category.name_en : category.name_ar}</p>
+                                    <p className="pl-3 pr-3 text-[14px] font-normal text-[#0C0D0D] capitalize">{t(`${category.name}`)}</p>
                                     {
                                         language === "en" ?
                                             <ChevronRight className="pr-3 text-[#57595B]" size={32} />
