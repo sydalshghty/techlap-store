@@ -22,6 +22,7 @@
     "view-all-btn": "view all",
     "home_btn": "Home",
     "shop_btn": "shop",
+    "all-products-title": "all products",
     "categories": [
         {
             "id": 1,
@@ -153,5 +154,21 @@
     "titleMobileAccessories": "Mobile Accessories",
     "titleTablets": "Tablet",
     "titleSpeakers": "Speakers",
-    "view-all": "View All"
+    "view-all": "View All",
+    "show": "Show",
+    "of": "of",
+    "products": "products",
+    "filter_products_title": "Filter Products",
+    "delete-btn": "Clear All",
+    "categories-title": "categories",
+    "price-range": "Price Range (EGP)",
+    "from": "From",
+    "to": "To",
+    "brands-title": "brands",
+    "filter-btn": "Apply Filters",
+    "sort-by": "Sort By",
+    "default-sorting": "Default Sorting",
+    "price-low": "Price: Low to High",
+    "price-high": "Price: High to Low",
+    "high-discount": "High Discount"
 }

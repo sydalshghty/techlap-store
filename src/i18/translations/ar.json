@@ -21,6 +21,7 @@
     "view-all-btn": "عرض الكل",
     "home_btn": "الرئيسية",
     "shop_btn": "المتجر",
+    "all-products-title": "جميع المنتجات",
     "categories": [
         {
             "id": 1,
@@ -153,5 +154,21 @@
     "titleMobileAccessories": "اكسسوارات الموبيلات",
     "titleTablets": "تابلت",
     "titleSpeakers": "سبيكر",
-    "view-all": "عرض الكل"
+    "view-all": "عرض الكل",
+    "show": "عرض",
+    "of": "من اصل",
+    "products": "منتج",
+    "filter_products_title": "تصفية المنتجات",
+    "delete-btn": "مسح الكل",
+    "categories-title": "التصنيفات",
+    "price-range": "نطاق السعر (جنيه)",
+    "from": "من",
+    "to": "إلى",
+    "brands-title": "العلامة التجارية",
+    "filter-btn": "تطبيق الفلاتر",
+    "sort-by": "ترتيب حسب",
+    "default-sorting": "الترتيب الافتراضي",
+    "price-low": "السعر: من الأقل الي الاعلي",
+    "price-high": "السعر: من الاعلي  الي الأقل",
+    "high-discount": "أعلى خصم"
 }

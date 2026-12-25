@@ -19,6 +19,9 @@
   --yellow-color: #F59E0B;
   --offers-color: #F43F5E;
   --bg-icon: #F0F9FF;
+  --link-color: #404752;
+  --span-color-1: #091C34;
+  --stroke-color: #C0C7D3;
 }
 @theme {
   --font-cairo: "Cairo", sans-serif;
